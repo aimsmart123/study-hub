@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Encrypt Class-level index pages with StatiCrypt
+      - name: Encrypt CBSE Class-10 index with StatiCrypt
         env:
           CLASS10_PASSWORD: ${{ secrets.CLASS10_PASSWORD }}
         run: |
@@ -45,7 +45,8 @@ jobs:
             --template-title "AIM SMART – Enter Password" \
             --template-instructions "Enter the password given by your teacher" \
             --template-button "Unlock"
-            - name: Encrypt ICSE Class-9 index with StatiCrypt
+
+      - name: Encrypt ICSE Class-9 index with StatiCrypt
         env:
           ICSE9_PASSWORD: ${{ secrets.ICSE9_PASSWORD }}
         run: |
