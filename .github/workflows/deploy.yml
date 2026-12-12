@@ -45,6 +45,18 @@ jobs:
             --template-title "AIM SMART – Enter Password" \
             --template-instructions "Enter the password given by your teacher" \
             --template-button "Unlock"
+            - name: Encrypt ICSE Class-9 index with StatiCrypt
+        env:
+          ICSE9_PASSWORD: ${{ secrets.ICSE9_PASSWORD }}
+        run: |
+          npx --yes staticrypt ICSE/Class-9/index.html \
+            -p "$ICSE9_PASSWORD" \
+            -d ICSE/Class-9 \
+            --remember 0 \
+            --short \
+            --template-title "AIM SMART – Enter Password" \
+            --template-instructions "Enter the password given by your teacher" \
+            --template-button "Unlock"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
