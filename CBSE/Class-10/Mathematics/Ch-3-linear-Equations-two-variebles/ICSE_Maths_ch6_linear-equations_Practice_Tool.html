@@ -1,0 +1,2062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <title><!-- SHELL-TITLE -->Class 9 ICSE Maths – Chapter 6: Simultaneous Linear Equations | AIM SMART<!-- /SHELL-TITLE --></title>
+
+    <!-- SHELL-FONTS-BEGIN --><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /><!-- SHELL-FONTS-END -->
+
+    <!-- ===== MATHJAX CONFIG ===== -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            svg: { fontCache: 'global' },
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" id="MathJax-script" async></script>
+
+    <style>
+        /* ===== ROOT & THEME VARIABLES ===== */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #172554;
+            --primary-light: #dbeafe;
+            --accent: #f59e0b;
+            --accent-light: #fef3c7;
+            --card-white: #ffffff;
+            --text-dark: #0f172a;
+            --text-light: #475569;
+            --border-radius: 20px;
+            --border-radius-sm: 12px;
+            --shadow-sm: 0 4px 16px rgba(0,0,0,0.06);
+            --shadow-md: 0 10px 28px rgba(0,0,0,0.09);
+            --shadow-glow: 0 8px 32px rgba(30,58,138,0.18);
+
+            --source-all: #1e3a8a;
+            --source-all-bg: #dbeafe;
+            --source-pyq: #dc2626;
+            --source-pyq-bg: #fee2e2;
+            --source-textbook: #2563eb;
+            --source-textbook-bg: #dbeafe;
+            --source-web: #8b5cf6;
+            --source-web-bg: #ede9fe;
+            --source-ai: #059669;
+            --source-ai-bg: #d1fae5;
+
+            --answer-green: #15803d;
+            --hint-purple: #7e22ce;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(145deg, #f0f9ff 0%, #e0f2fe 30%, #ecfdf5 70%, #f0fdf4 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 20px 14px;
+            min-height: 100vh;
+        }
+        body.lite-mode * {
+            transition: none !important;
+            animation: none !important;
+            backdrop-filter: none !important;
+            box-shadow: none !important;
+        }
+        button, a, input[type="checkbox"], input[type="radio"] { -webkit-tap-highlight-color: transparent; }
+        .container { max-width: 1200px; margin: 0 auto; }
+
+        /* ===== DATA BANNER ===== */
+        .data-banner {
+            background: #fee2e2;
+            border: 2px solid #dc2626;
+            border-radius: 12px;
+            padding: 12px 18px;
+            margin-bottom: 16px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #991b1b;
+        }
+        .data-banner .banner-detail {
+            font-size: 0.75rem;
+            font-weight: 500;
+            margin-top: 4px;
+            color: #b91c1c;
+        }
+
+        /* ===== HERO HEADER ===== */
+        .hero {
+            background: linear-gradient(135deg, #091e3a 0%, #1e3a8a 35%, #0f766e 75%, #064e3b 100%);
+            border-radius: var(--border-radius);
+            padding: 40px 28px 32px;
+            margin-bottom: 24px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 16px 44px rgba(0,0,0,0.22);
+            border: 1px solid rgba(255,255,255,0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-badge {
+            background: rgba(245,158,11,0.25);
+            display: inline-block;
+            padding: 5px 22px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border: 1px solid rgba(245,158,11,0.4);
+        }
+        .hero h1 {
+            font-family: 'IBM Plex Sans', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        .hero h1 .highlight { color: #fcd34d; }
+        .hero .sub {
+            font-size: 1.05rem;
+            font-weight: 700;
+            background: rgba(0,0,0,0.32);
+            display: inline-block;
+            padding: 6px 22px;
+            border-radius: 50px;
+            margin-top: 6px;
+        }
+        .hero .meta-chips {
+            margin-top: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+        .hero .chip {
+            background: rgba(255,255,255,0.14);
+            backdrop-filter: blur(8px);
+            padding: 3px 14px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* ===== THEORY & FORMULAS ACCORDION ===== */
+        .theory-section {
+            background: var(--card-white);
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+        .theory-header {
+            padding: 18px 24px;
+            background: linear-gradient(135deg, #1e3a8a, #0f766e);
+            color: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1.05rem;
+            user-select: none;
+        }
+        .theory-header:hover { opacity: 0.95; }
+        .theory-header .toggle-icon { transition: transform 0.3s ease; font-size: 1.1rem; }
+        .theory-header .toggle-icon.open { transform: rotate(180deg); }
+        .theory-content {
+            padding: 0 24px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.6s ease, padding 0.3s ease;
+            background: #ffffff;
+        }
+        .theory-content.open {
+            max-height: 9000px;
+            padding: 24px;
+        }
+        .formula-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 18px;
+            margin-top: 12px;
+        }
+        .formula-card {
+            background: #f8fafc;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            transition: 0.3s;
+        }
+        .formula-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .formula-card .formula-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .formula-card .formula-title .tag {
+            font-size: 0.65rem;
+            padding: 2px 10px;
+            border-radius: 30px;
+            font-weight: 700;
+            background: #e2e8f0;
+            color: #334155;
+        }
+        .formula-card .formula-body {
+            font-size: 0.84rem;
+            line-height: 1.7;
+            padding: 12px 14px;
+            background: #ffffff;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent);
+        }
+        .formula-card .formula-body .formula-box {
+            background: #f8fafc;
+            padding: 8px 12px;
+            border-radius: 8px;
+            margin: 6px 0;
+            text-align: center;
+            font-weight: 700;
+            font-size: 0.92rem;
+            border: 1px solid #cbd5e1;
+        }
+        .formula-card .formula-body .key-point {
+            background: #f0fdf4;
+            padding: 6px 10px;
+            border-radius: 6px;
+            margin-top: 6px;
+            border-left: 3px solid #16a34a;
+            font-weight: 500;
+        }
+
+        /* ===== SMART STUDY TIPS & TRENDS ===== */
+        .smart-tips {
+            background: #ffffff;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+        .tips-header {
+            padding: 16px 22px;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1rem;
+            user-select: none;
+        }
+        .tips-header:hover { opacity: 0.94; }
+        .tips-header .toggle-icon { transition: transform 0.3s ease; }
+        .tips-header .toggle-icon.open { transform: rotate(180deg); }
+        .tips-content {
+            padding: 0 22px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.6s ease, padding 0.3s ease;
+            background: #ffffff;
+        }
+        .tips-content.open {
+            max-height: 5000px;
+            padding: 22px;
+        }
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+        }
+        .tip-card {
+            background: #f8fafc;
+            border-radius: 14px;
+            padding: 14px 16px;
+            border: 1px solid #e2e8f0;
+        }
+        .tip-card.priority-1 { border-left: 5px solid #ef4444; }
+        .tip-card.priority-2 { border-left: 5px solid #f59e0b; }
+        .tip-card.priority-3 { border-left: 5px solid #10b981; }
+        .tip-card.priority-4 { border-left: 5px solid #8b5cf6; }
+        .tip-card.priority-5 { border-left: 5px solid #3b82f6; }
+        .tip-card.exam-tips { border-left: 5px solid #ec4899; }
+        .tip-card .tip-title {
+            font-weight: 700;
+            font-size: 0.88rem;
+            margin-bottom: 6px;
+            color: var(--text-dark);
+        }
+        .weight-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .weight-bar {
+            height: 7px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .weight-fill { height: 100%; border-radius: 10px; }
+
+        /* ===== CONTROLS & STATS BAR ===== */
+        .controls-bar {
+            background: var(--card-white);
+            border-radius: var(--border-radius);
+            padding: 14px 20px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid #e2e8f0;
+        }
+        .controls-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 18px;
+            align-items: center;
+        }
+        .controls-bar label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+        .controls-bar label:hover { color: var(--text-dark); }
+        .controls-bar input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--primary);
+            cursor: pointer;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+            gap: 8px;
+            background: var(--card-white);
+            border-radius: var(--border-radius);
+            padding: 12px 18px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 16px;
+            border: 1px solid #e2e8f0;
+        }
+        .stat-item { text-align: center; }
+        .stat-item .num { font-size: 1.4rem; font-weight: 700; color: var(--text-dark); line-height: 1.2; }
+        .stat-item .label { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-light); font-weight: 700; }
+
+        /* ===== OPTION 4 MULTI-LAYER FILTERS ===== */
+        .filter-bar {
+            background: var(--card-white);
+            border-radius: var(--border-radius);
+            padding: 16px 20px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 16px;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            align-items: center;
+        }
+        .filter-label {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            min-width: 95px;
+        }
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            align-items: center;
+        }
+        .filter-btn {
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 40px;
+            border: 2px solid #cbd5e1;
+            background: transparent;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #334155;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: inherit;
+        }
+        .filter-btn:hover { border-color: var(--primary); color: var(--text-dark); }
+        .filter-btn.active {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: white;
+        }
+        .filter-btn .count-badge {
+            background: rgba(0,0,0,0.08);
+            border-radius: 20px;
+            padding: 1px 7px;
+            font-size: 0.68rem;
+            font-weight: 700;
+        }
+        .filter-btn.active .count-badge {
+            background: rgba(255,255,255,0.25);
+            color: white;
+        }
+
+        /* Source filter buttons & colours */
+        .source-btn {
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 6px 18px;
+            border-radius: 40px;
+            border: 2px solid #cbd5e1;
+            background: transparent;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #334155;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: inherit;
+        }
+        .source-btn:hover { border-color: var(--primary); }
+        .source-btn.all.active { background: var(--source-all); border-color: var(--source-all); color: white; }
+        .source-btn.pyq.active { background: var(--source-pyq); border-color: var(--source-pyq); color: white; }
+        .source-btn.textbook.active { background: var(--source-textbook); border-color: var(--source-textbook); color: white; }
+        .source-btn.web.active { background: var(--source-web); border-color: var(--source-web); color: white; }
+        .source-btn.ai.active { background: var(--source-ai); border-color: var(--source-ai); color: white; }
+        .source-btn .count-badge {
+            background: rgba(0,0,0,0.08);
+            border-radius: 20px;
+            padding: 1px 7px;
+            font-size: 0.68rem;
+            font-weight: 700;
+        }
+        .source-btn.active .count-badge {
+            background: rgba(255,255,255,0.25);
+            color: white;
+        }
+
+        /* SVG Toolbar */
+        .svg-toolbar {
+            display: none;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            padding-top: 8px;
+            border-top: 1px dashed #e2e8f0;
+        }
+        .svg-wrap {
+            margin: 12px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            background: #ffffff;
+            overflow: hidden;
+        }
+        .svg-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 12px;
+            background: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #475569;
+        }
+        .svg-container { padding: 12px; text-align: center; }
+        .svg-container svg { max-width: 100%; height: auto; }
+        .svg-btn {
+            padding: 3px 10px;
+            border-radius: 18px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            border: 1px solid #cbd5e1;
+            background: white;
+            cursor: pointer;
+            color: #334155;
+        }
+        .svg-btn-remove { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+        .svg-restore { display: none; padding: 8px 12px; background: #fffbeb; font-size: 0.78rem; color: #92400e; }
+        .svg-wrap.svg-off .svg-bar, .svg-wrap.svg-off .svg-container { display: none; }
+        .svg-wrap.svg-off .svg-restore { display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+        body.svg-hide-all .svg-wrap { display: none; }
+
+        /* Search Row */
+        .search-wrap {
+            position: relative;
+            flex-grow: 1;
+            max-width: 480px;
+        }
+        .search-input {
+            width: 100%;
+            padding: 8px 36px 8px 14px;
+            border-radius: 30px;
+            border: 2px solid #cbd5e1;
+            font-size: 0.85rem;
+            font-family: inherit;
+            outline: none;
+            transition: 0.2s;
+        }
+        .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(30,58,138,0.15); }
+        .search-clear {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #94a3b8;
+            font-size: 1rem;
+            display: none;
+        }
+
+        /* ===== QUESTION CARD LAYOUT ===== */
+        .question-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .q-wrapper {
+            background: var(--card-white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            content-visibility: auto;
+        }
+        .q-wrapper:hover { box-shadow: var(--shadow-md); }
+        .q-wrapper.bookmarked { border-left: 6px solid var(--accent); }
+        .q-wrapper.done { border-left: 6px solid var(--answer-green); }
+        .q-wrapper.revisit { border-left: 6px solid #dc2626; }
+
+        .q-main { padding: 22px 24px; flex-grow: 1; }
+        .q-header {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+        .q-badge {
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .q-badge.qnum { background: #f59e0b; color: #0f172a; border: 1px solid #d97706; }
+        .q-badge.paper { background: #0f172a; color: white; }
+        .q-badge.section { background: #334155; color: white; }
+        .q-badge.marks { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+        .q-badge.difficulty-easy { background: #dcfce7; color: #15803d; }
+        .q-badge.difficulty-medium { background: #fef3c7; color: #b45309; }
+        .q-badge.difficulty-hard { background: #fee2e2; color: #b91c1c; }
+
+        .q-badge.source-pyq { background: var(--source-pyq-bg); color: var(--source-pyq); border: 1px solid rgba(220,38,38,0.3); }
+        .q-badge.source-textbook { background: var(--source-textbook-bg); color: var(--source-textbook); border: 1px solid rgba(37,99,235,0.3); }
+        .q-badge.source-web { background: var(--source-web-bg); color: var(--source-web); border: 1px solid rgba(139,92,246,0.3); }
+        .q-badge.source-ai { background: var(--source-ai-bg); color: var(--source-ai); border: 1px solid rgba(5,150,105,0.3); }
+
+        .q-badge.topic-1 { background: #dbeafe; color: #1e3a8a; }
+        .q-badge.topic-2 { background: #ccfbf1; color: #0f766e; }
+        .q-badge.topic-3 { background: #fef3c7; color: #b45309; }
+        .q-badge.topic-4 { background: #ede9fe; color: #6d28d9; }
+        .q-badge.topic-5 { background: #d1fae5; color: #047857; }
+
+        .q-text {
+            font-size: 1.02rem;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-bottom: 14px;
+            font-weight: 500;
+        }
+        .q-number-prefix {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-weight: 700;
+            padding: 1px 8px;
+            border-radius: 6px;
+            margin-right: 6px;
+            font-size: 0.92rem;
+        }
+        .q-passage {
+            background: #f8fafc;
+            border-left: 4px solid var(--primary);
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 0.92rem;
+            line-height: 1.6;
+            margin-bottom: 14px;
+            color: #334155;
+        }
+
+        /* ===== OPTIONS & MCQ ===== */
+        .q-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        .q-options label {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 14px;
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 0.92rem;
+            transition: 0.2s;
+        }
+        .q-options label:hover { border-color: var(--primary); background: #f0f9ff; }
+        .q-options label.selected { border-color: var(--primary); background: #dbeafe; font-weight: 600; }
+        .q-options label.correct { border-color: #22c55e; background: #dcfce7; color: #15803d; font-weight: 700; }
+        .q-options label.wrong { border-color: #ef4444; background: #fee2e2; color: #b91c1c; }
+        .q-options input[type="radio"] { margin-top: 4px; accent-color: var(--primary); }
+
+        /* Sub-questions (Case-study / Multi-part) */
+        .sub-questions {
+            margin: 14px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .sub-q-card {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 10px 14px;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .sub-q-card .sub-label {
+            font-weight: 700;
+            color: var(--primary);
+            margin-right: 6px;
+        }
+
+        /* ===== QUESTION ACTIONS & BUTTONS ===== */
+        .q-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid #f1f5f9;
+        }
+        .btn-action {
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            border: 1px solid #cbd5e1;
+            background: #f8fafc;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #334155;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-family: inherit;
+        }
+        .btn-action:hover { background: #e2e8f0; color: #0f172a; }
+        .btn-action.active { background: var(--primary); border-color: var(--primary); color: white; }
+        .btn-action.done-active { background: #15803d; border-color: #15803d; color: white; }
+        .btn-action.revisit-active { background: #dc2626; border-color: #dc2626; color: white; }
+        .btn-action.btn-hint { background: #faf5ff; border-color: #d8b4fe; color: #7e22ce; }
+        .btn-action.btn-hint:hover { background: #f3e8ff; }
+        .btn-action.btn-board { background: #ecfdf5; border-color: #6ee7b7; color: #047857; }
+        .btn-action.btn-board:hover { background: #d1fae5; }
+        .btn-action.btn-check { background: var(--primary); border-color: var(--primary); color: white; }
+        .btn-action.btn-check:hover { background: var(--primary-dark); }
+
+        .hint-box {
+            background: #faf5ff;
+            border-left: 4px solid var(--hint-purple);
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: #581c87;
+            display: none;
+        }
+        .solution-box {
+            background: #f0fdf4;
+            border-left: 4px solid var(--answer-green);
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-top: 12px;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            color: #14532d;
+            display: none;
+        }
+        .solution-box h5 {
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            color: #166534;
+        }
+
+        /* ===== FIGURE UPLOAD SIDE PANEL ===== */
+        .q-figure-side {
+            background: #f8fafc;
+            border-top: 1px solid #e2e8f0;
+            padding: 16px 24px;
+        }
+        .q-figure-side.collapsed .fig-body { display: none; }
+        .fig-panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            gap: 10px;
+        }
+        .fig-panel-header h4 { font-size: 0.8rem; font-weight: 700; color: #475569; text-transform: uppercase; }
+        .drop-zone {
+            border: 2px dashed #94a3b8;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            background: white;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.85rem;
+            color: #64748b;
+            font-weight: 600;
+        }
+        .drop-zone:hover, .drop-zone.dragover { border-color: var(--primary); background: #f0f9ff; color: var(--primary); }
+        .fig-preview {
+            text-align: center;
+            background: white;
+            padding: 10px;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            margin-bottom: 8px;
+        }
+        .fig-preview img {
+            max-width: 100%;
+            max-height: 420px;
+            object-fit: contain;
+            border-radius: 6px;
+        }
+        .fig-label {
+            font-size: 0.72rem;
+            color: #475569;
+            font-weight: 700;
+            margin-top: 6px;
+        }
+        .fig-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .fig-controls button {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid #cbd5e1;
+            background: white;
+            color: #334155;
+            transition: 0.2s;
+            font-family: inherit;
+        }
+        .fig-controls button:hover { background: #f1f5f9; }
+        .fig-controls .btn-fig-reset { color: #b45309; border-color: #f59e0b; background: #fffbeb; }
+
+        /* ===== DRAWING BOARD MODAL ===== */
+        .board-modal {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(15,23,42,0.75);
+            backdrop-filter: blur(4px);
+            z-index: 10000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+        .board-wrap {
+            background: white;
+            border-radius: var(--border-radius);
+            width: 100%;
+            max-width: 960px;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.35);
+        }
+        .board-header {
+            padding: 12px 18px;
+            background: #0f172a;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+        .board-tools {
+            padding: 8px 16px;
+            background: #f1f5f9;
+            border-bottom: 1px solid #cbd5e1;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            align-items: center;
+        }
+        .board-canvas-wrap {
+            flex-grow: 1;
+            position: relative;
+            background: #ffffff;
+            cursor: crosshair;
+            overflow: hidden;
+        }
+        #boardCanvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+            touch-action: none;
+        }
+
+        /* ===== SAVE OVERLAY (IPHONE SAFE) ===== */
+        .save-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 20000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .save-card {
+            background: white;
+            padding: 24px;
+            border-radius: var(--border-radius);
+            max-width: 440px;
+            text-align: center;
+        }
+        .save-card img { max-width: 100%; max-height: 260px; border-radius: 8px; margin: 12px 0; }
+
+        /* ===== EMPTY STATE ===== */
+        .no-results {
+            text-align: center;
+            padding: 50px 20px;
+            background: white;
+            border-radius: var(--border-radius);
+            color: #64748b;
+            font-weight: 600;
+            display: none;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .hero { padding: 26px 16px; }
+            .q-main { padding: 16px; }
+            .filter-label { min-width: 100%; margin-bottom: 4px; }
+            .q-options { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- SHELL-HERO-BEGIN -->
+        <header class="hero">
+            <div class="hero-badge">ICSE CLASS 9 • MATHEMATICS • CHAPTER 6</div>
+            <h1>Chapter 6: <span class="highlight">Simultaneous Linear Equations</span></h1>
+            <div class="sub">🎯 5 Practice Papers · 85 ICSE Pattern Questions · 40 Marks Blueprint</div>
+            <div class="meta-chips"><span class="chip">📋 85 Questions</span><span class="chip">💯 200 Total Marks</span><span class="chip">📝 5 Practice Papers (40m each)</span></div>
+        </header>
+        <!-- SHELL-HERO-END -->
+
+        <!-- Data Banner for Count / Load Warnings -->
+        <div id="dataBanner" class="data-banner" style="display: none;"></div>
+
+        <!-- SHELL-THEORY-BEGIN -->
+        <section class="theory-section">
+            <div class="theory-header" onclick="toggleTheory()">
+                <span>📖 Chapter Notes, Concepts, Tips &amp; Tricks</span>
+                <span class="toggle-icon" id="theoryToggleIcon">▼</span>
+            </div>
+            <div class="theory-content" id="theoryContent">
+                <div class="formula-grid">
+                    <div class="formula-card">
+                        <div class="formula-title">1. Simultaneous Linear Equations <span class="tag">Core Concept</span></div>
+                        <div class="formula-body">An equation of the form $ax + by + c = 0$ (where $a, b, c$ are real constants and $x, y$ have degree $1$) is a linear equation in two variables. Two such equations in the same two variables form a system of simultaneous linear equations.<div class="key-point">• <strong>Solution:</strong> An ordered pair $(x, y)$ that satisfies both equations simultaneously.</div><div class="key-point">• <strong>Consistency:</strong> Unique solution when $\frac{a_1}{a_2} \neq \frac{b_1}{b_2}$; no solution (parallel lines) when $\frac{a_1}{a_2} = \frac{b_1}{b_2} \neq \frac{c_1}{c_2}$.</div></div>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula-title">2. Elimination by Substitution <span class="tag">Method 1</span></div>
+                        <div class="formula-body">Express one variable in terms of the other from the simpler equation, substitute it into the second equation to get a single-variable linear equation, solve, and back-substitute.<div class="key-point">• <strong>Best Used When:</strong> One variable already has coefficient $1$ or $-1$ (e.g., $y = 4x - 7$).</div><div class="key-point">• <strong>Tip:</strong> Always substitute back into the rearranged expression to avoid arithmetic errors.</div></div>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula-title">3. Elimination by Equating Coefficients <span class="tag">Method 2</span></div>
+                        <div class="formula-body">Multiply one or both equations by suitable non-zero constants so that the coefficients of either $x$ or $y$ become numerically equal, then add (opposite signs) or subtract (same signs) to eliminate that variable.<div class="key-point">• <strong>Symmetric Coefficients Shortcut:</strong> For $ax + by = c$ and $bx + ay = d$ (e.g., $41x + 53y = 135$, $53x + 41y = 147$), first <strong>add</strong> both equations to get $x + y$, and <strong>subtract</strong> them to get $x - y$!</div></div>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula-title">4. Cross-Multiplication Method <span class="tag">Method 3</span></div>
+                        <div class="formula-body">Rewrite both equations in standard form $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$ (all terms on LHS, $0$ on RHS) before applying the formula:<div class="key-point">• <strong>Formula:</strong> $\frac{x}{b_1c_2 - b_2c_1} = \frac{y}{c_1a_2 - c_2a_1} = \frac{1}{a_1b_2 - a_2b_1}$ (provided $a_1b_2 - a_2b_1 \neq 0$).</div><div class="key-point">• <strong>Common Trap:</strong> Forgetting to move the constant term to the LHS flips the sign of $c_1, c_2$!</div></div>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula-title">5. Equations Reducible to Linear Form <span class="tag">Special Form</span></div>
+                        <div class="formula-body">When variables appear in denominators (e.g., $\frac{a}{x} + \frac{b}{y} = c$ or $\frac{p}{x+y} + \frac{q}{x-y} = r$), substitute $u = \frac{1}{x}, v = \frac{1}{y}$ (or $u = \frac{1}{x+y}, v = \frac{1}{x-y}$) to convert them into standard linear equations.<div class="key-point">• <strong>$xy$ Term Trick:</strong> Equations like $x + y = 2xy$ divide cleanly by $xy$ ($x, y \neq 0$) to give $\frac{1}{y} + \frac{1}{x} = 2$.</div></div>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula-title">6. Word Problems Blueprint <span class="tag">Applications</span></div>
+                        <div class="formula-body">Translate word statements step-by-step into two linear equations in $x$ and $y$:<div class="key-point">• <strong>2-Digit Number:</strong> Original $= 10x + y$ ($x =$ tens, $y =$ units); Reversed $= 10y + x$.</div><div class="key-point">• <strong>Fractions & Ages:</strong> Fraction $= \frac{x}{y}$; after $k$ years, both ages increase by $k$; $k$ years ago, both decrease by $k$.</div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SHELL-THEORY-END -->
+
+        <!-- SHELL-TIPS-BEGIN -->
+        <section class="smart-tips">
+            <div class="tips-header" onclick="toggleTips()">
+                <span>📊 Smart Study Tips &amp; Trends + Key Observations</span>
+                <span class="toggle-icon" id="tipsToggleIcon">▼</span>
+            </div>
+            <div class="tips-content" id="tipsContent">
+                <div class="tips-grid">
+                    <div class="tip-card priority-1">
+                        <div class="tip-title">🥇 Priority 1: Word Problems</div>
+                        <div class="weight-row"><span>Marks Share: &lt;strong&gt;46%&lt;/strong&gt;</span><span>34 Qs</span></div><div class="weight-bar"><div class="weight-fill" style="width:46%;background:#ef4444;"></div></div>
+                        <p style="font-size:0.78rem;color:#475569;line-height:1.6;">Numbers, 2-digit reversals, fractions, ages, and cost/work problems dominate Section B (3m & 4m) plus Section A MCQs.</p>
+                    </div>
+                    <div class="tip-card priority-2">
+                        <div class="tip-title">🥈 Priority 2: Equations Reducible to Linear Form</div>
+                        <div class="weight-row"><span>Marks Share: &lt;strong&gt;17.5%&lt;/strong&gt;</span><span>13 Qs</span></div><div class="weight-bar"><div class="weight-fill" style="width:17.5%;background:#f59e0b;"></div></div>
+                        <p style="font-size:0.78rem;color:#475569;line-height:1.6;">High-yield 3m & 4m questions involving 1/x, 1/y, 1/(x+y), 1/(x-y), and xy-division forms.</p>
+                    </div>
+                    <div class="tip-card priority-3">
+                        <div class="tip-title">🥉 Priority 3: Cross-Multiplication Method</div>
+                        <div class="weight-row"><span>Marks Share: &lt;strong&gt;14.5%&lt;/strong&gt;</span><span>12 Qs</span></div><div class="weight-bar"><div class="weight-fill" style="width:14.5%;background:#10b981;"></div></div>
+                        <p style="font-size:0.78rem;color:#475569;line-height:1.6;">Frequently tested as a compulsory method in Section A/B; always convert to ax + by + c = 0 first.</p>
+                    </div>
+                    <div class="tip-card priority-4">
+                        <div class="tip-title">📘 Priority 4: Elimination Method</div>
+                        <div class="weight-row"><span>Marks Share: &lt;strong&gt;13.5%&lt;/strong&gt;</span><span>15 Qs</span></div><div class="weight-bar"><div class="weight-fill" style="width:13.5%;background:#8b5cf6;"></div></div>
+                        <p style="font-size:0.78rem;color:#475569;line-height:1.6;">Core algebraic skill appearing in MCQs, AR questions, and 3m/4m symmetric-coefficient problems.</p>
+                    </div>
+                    <div class="tip-card priority-5">
+                        <div class="tip-title">📗 Priority 5: Substitution Method</div>
+                        <div class="weight-row"><span>Marks Share: &lt;strong&gt;8.5%&lt;/strong&gt;</span><span>11 Qs</span></div><div class="weight-bar"><div class="weight-fill" style="width:8.5%;background:#3b82f6;"></div></div>
+                        <p style="font-size:0.78rem;color:#475569;line-height:1.6;">Tested in Section A 3m problems and quick 1m MCQs/Valid-Statement checks.</p>
+                    </div>
+                    <div class="tip-card exam-tips">
+                        <div class="tip-title">📌 Source Distribution &amp; Key Exam Observations</div>
+                        <p id="distSummary" style="font-size:0.78rem;color:#475569;line-height:1.6;margin-bottom:6px;">Loading distribution from question bank…</p>
+                        <p style="font-size:0.75rem;color:#b91c1c;font-weight:700;line-height:1.5;">⚠️ Word Problems (46%) and Reducible Equations (17.5%) together contribute over 63% of total marks across the 5 papers. In Section A, expect Assertion–Reason and Valid-Statement MCQs testing solution verification and consistency conditions alongside standard algebraic solving.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SHELL-TIPS-END -->
+
+        <!-- ===== CONTROLS & STATS BAR ===== -->
+        <div class="controls-bar">
+            <div class="controls-group">
+                <label><input type="checkbox" id="showAnswers" onchange="toggleAnswers(this.checked)" /> <span>Show Solutions</span></label>
+                <label><input type="checkbox" id="showHints" onchange="toggleHints(this.checked)" /> <span>Show Hints</span></label>
+                <label><input type="checkbox" id="bookmarksOnly" onchange="filterBookmarks(this.checked)" /> <span>⭐ Bookmarks Only</span></label>
+                <label><input type="checkbox" id="liteMode" onchange="toggleLiteMode(this.checked)" /> <span>⚡ Lite Mode</span></label>
+            </div>
+            <div class="controls-group">
+                <button class="btn-action" onclick="resetProgress()">🔄 Reset Progress</button>
+            </div>
+        </div>
+
+        <!-- Live Statistics Bar -->
+        <div class="stats-grid">
+            <div class="stat-item"><div class="num" id="statTotal">0</div><div class="label">Total Qs</div></div>
+            <div class="stat-item"><div class="num" id="statDone" style="color:#15803d;">0</div><div class="label">Done</div></div>
+            <div class="stat-item"><div class="num" id="statAttempted">0</div><div class="label">MCQ Attempted</div></div>
+            <div class="stat-item"><div class="num" id="statCorrect" style="color:#15803d;">0</div><div class="label">MCQ Correct</div></div>
+            <div class="stat-item"><div class="num" id="statAccuracy">0%</div><div class="label">Accuracy</div></div>
+            <div class="stat-item"><div class="num" id="statBookmarks" style="color:#d97706;">0</div><div class="label">Bookmarks</div></div>
+            <div class="stat-item"><div class="num" id="statFigures" style="color:#0f766e;">0</div><div class="label">Figures</div></div>
+        </div>
+
+        <!-- SHELL-FILTERS-BEGIN -->
+        <div class="filter-bar">
+            <div class="filter-row"><div class="filter-label">📄 Papers:</div><div class="filter-group" id="paperFilters"><button class="filter-btn active" data-filter="paper" data-val="all">All Papers <span class="count-badge" id="cntPaperAll">0</span></button><button class="filter-btn" data-filter="paper" data-val="1">Paper 1 <span class="count-badge" id="cntP1">0</span></button><button class="filter-btn" data-filter="paper" data-val="2">Paper 2 <span class="count-badge" id="cntP2">0</span></button><button class="filter-btn" data-filter="paper" data-val="3">Paper 3 <span class="count-badge" id="cntP3">0</span></button><button class="filter-btn" data-filter="paper" data-val="4">Paper 4 <span class="count-badge" id="cntP4">0</span></button><button class="filter-btn" data-filter="paper" data-val="5">Paper 5 <span class="count-badge" id="cntP5">0</span></button></div></div>
+            <div class="filter-row"><div class="filter-label">📚 Source:</div><div class="filter-group" id="sourceFilters"><button class="source-btn all active" data-filter="source" data-val="all">All Sources <span class="count-badge" id="cntAll">0</span></button><button class="source-btn pyq" data-filter="source" data-val="pyq" style="display:none;">PYQ <span class="count-badge" id="cntPyq">0</span></button><button class="source-btn textbook" data-filter="source" data-val="textbook">Selina Ch. 6 <span class="count-badge" id="cntTextbook">0</span></button><button class="source-btn web" data-filter="source" data-val="web">B. Nirmala Shastry <span class="count-badge" id="cntWeb">0</span></button><button class="source-btn ai" data-filter="source" data-val="ai" style="display:none;">AI <span class="count-badge" id="cntAi">0</span></button></div></div>
+            <div class="filter-row"><div class="filter-label">🏷️ Section:</div><div class="filter-group" id="sectionFilters"><button class="filter-btn active" data-filter="section" data-val="all">All Sections <span class="count-badge" id="cntSecAll">0</span></button><button class="filter-btn" data-filter="section" data-val="A">Sec A (20m) <span class="count-badge" id="cntSecA">0</span></button><button class="filter-btn" data-filter="section" data-val="B">Sec B (20m) <span class="count-badge" id="cntSecB">0</span></button></div></div>
+            <div class="filter-row"><div class="filter-label">🎯 Topic:</div><div class="filter-group" id="topicFilters"><button class="filter-btn active" data-filter="topic" data-val="all">All Topics <span class="count-badge" id="cntTopAll">0</span></button><button class="filter-btn" data-filter="topic" data-val="Substitution Method">Substitution Method <span class="count-badge" id="cntTop1">0</span></button><button class="filter-btn" data-filter="topic" data-val="Elimination Method">Elimination Method <span class="count-badge" id="cntTop2">0</span></button><button class="filter-btn" data-filter="topic" data-val="Cross-Multiplication Method">Cross-Multiplication Method <span class="count-badge" id="cntTop3">0</span></button><button class="filter-btn" data-filter="topic" data-val="Equations Reducible to Linear Form">Equations Reducible to Linear Form <span class="count-badge" id="cntTop4">0</span></button><button class="filter-btn" data-filter="topic" data-val="Word Problems">Word Problems <span class="count-badge" id="cntTop5">0</span></button></div></div>
+            <div class="filter-row"><div class="filter-label">⚡ Difficulty:</div><div class="filter-group" id="diffFilters"><button class="filter-btn active" data-filter="diff" data-val="all">All <span class="count-badge" id="cntDiffAll">0</span></button><button class="filter-btn" data-filter="diff" data-val="easy">Easy <span class="count-badge" id="cntDiffEasy">0</span></button><button class="filter-btn" data-filter="diff" data-val="medium">Medium <span class="count-badge" id="cntDiffMed">0</span></button><button class="filter-btn" data-filter="diff" data-val="hard">Hard <span class="count-badge" id="cntDiffHard">0</span></button></div><div class="search-box" style="margin-left:auto;min-width:220px;"><input type="text" id="searchInput" placeholder="🔍 Search questions, theorems, years..." oninput="applyFilters()" /></div></div>
+        </div>
+        <!-- SHELL-FILTERS-END -->
+
+        <!-- SVG Global Toolbar (auto-shown if any SVGs exist) -->
+            <div class="svg-toolbar" id="svgToolbar">
+                <button type="button" class="svg-btn" id="btnToggleAllSvg" onclick="toggleHideAllSvgs()">🎨 Hide all SVGs</button>
+                <button type="button" class="svg-btn" onclick="restoreAllSvgs()">🧹 Restore all SVGs</button>
+                <button type="button" class="svg-btn" onclick="copyRemovedSvgList()">📋 Copy removed list</button>
+                <span id="svgCounterText" style="font-size:0.75rem;color:#475569;font-weight:700;">SVGs removed: 0 of 0</span>
+            </div>
+        </div>
+
+        <!-- Question Cards Grid -->
+        <main class="question-grid" id="questionGrid"></main>
+
+        <!-- No Results Fallback -->
+        <div class="no-results" id="noResults">
+            <h3>🔍 No questions match the selected filters</h3>
+            <p style="margin-top:6px;">Try adjusting your Paper, Source, Section, Topic, Difficulty, or Search query.</p>
+        </div>
+    </div>
+
+    <!-- ===== DRAWING BOARD MODAL ===== -->
+    <div class="board-modal" id="boardModal">
+        <div class="board-wrap">
+            <div class="board-header">
+                <span id="boardTitle">🎨 Scratchpad &amp; Rough Canvas (Question #)</span>
+                <button class="btn-action" onclick="closeBoard()" style="background:#ef4444;color:white;border:none;padding:3px 12px;">✕ Close</button>
+            </div>
+            <div class="board-tools">
+                <label style="font-size:0.75rem;font-weight:700;">Tool:
+                    <select id="boardTool" onchange="setBoardMode(this.value)" style="padding:3px 8px;border-radius:6px;border:1px solid #cbd5e1;">
+                        <option value="pen">✏️ Pen</option>
+                        <option value="line">📏 Line</option>
+                        <option value="eraser">🧹 Eraser</option>
+                    </select>
+                </label>
+                <label style="font-size:0.75rem;font-weight:700;">Color:
+                    <input type="color" id="boardColor" value="#1e3a8a" onchange="setBoardColor(this.value)" style="width:26px;height:24px;border:none;cursor:pointer;vertical-align:middle;" />
+                </label>
+                <label style="font-size:0.75rem;font-weight:700;">Size:
+                    <input type="range" id="boardSize" min="1" max="16" value="3" onchange="setBoardSize(this.value)" style="width:80px;vertical-align:middle;" />
+                </label>
+                <button class="btn-action" onclick="undoCanvas()">↩ Undo</button>
+                <button class="btn-action" onclick="redoCanvas()">↪ Redo</button>
+                <button class="btn-action" onclick="clearCanvas()">🗑 Clear</button>
+                <button class="btn-action" onclick="downloadBoard()">⬇ Save Image</button>
+            </div>
+            <div class="board-canvas-wrap" id="canvasWrap">
+                <canvas id="boardCanvas"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== IPHONE-SAFE SAVE OVERLAY ===== -->
+    <div class="save-overlay" id="saveOverlay" onclick="closeSaveOverlay(event)">
+        <div class="save-card">
+            <h4>💾 Download Ready</h4>
+            <p style="font-size:0.8rem;color:#475569;margin-top:4px;">Tap &amp; hold the image to save on iOS, or click below:</p>
+            <img id="saveOverlayImg" src="" alt="Export" />
+            <br />
+            <a id="saveOverlayLink" class="btn-action btn-check" href="" download="image.jpg" style="text-decoration:none;display:inline-block;margin-top:8px;">⬇ Download File</a>
+        </div>
+    </div>
+
+    <!-- ===== CONSTANTS & EMPTY DATA BLOCKS (V9 PIPELINE) ===== -->
+    <script>
+    var DOC_ID = 'ICSE_Maths_ch6_linear-equations';
+    var SHELL_CONFIG = {"topics": ["Substitution Method", "Elimination Method", "Cross-Multiplication Method", "Equations Reducible to Linear Form", "Word Problems"], "papers": 5, "sections": [{"id": "A", "label": "Sec A (20m)"}, {"id": "B", "label": "Sec B (20m)"}], "sources": {"textbook": "Selina Ch. 6", "web": "B. Nirmala Shastry", "custom": "Nootan"}};
+    var EXPECTED_QUESTION_COUNT = 85;
+    </script>
+    <!-- QDATA-BEGIN --><script type="application/json" id="questionsDataJSON">[{"id":1,"paper":1,"section":"A","source":"web","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q1","page":60,"difficulty":"easy","question":"Q1 (i) The solution for equations $x + y = 3$ and $x - y = 7$ is ______.","options":["(2, 1)","(5, -2)","(5, 2)","(4, -1)"],"answer":"(5, -2)","hint":"Add the two equations directly to eliminate $y$.","explanation":"Adding $x + y = 3$ and $x - y = 7$ gives $2x = 10 \\Rightarrow x = 5$. Substituting $x = 5$ into $x + y = 3$ gives $y = 3 - 5 = -2$. Hence, the solution is $(5, -2)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":2,"paper":1,"section":"A","source":"web","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q2","page":60,"difficulty":"easy","question":"Q1 (ii) Which of the following satisfy the equations $x - 2y = 7$ and $3x + 2y = 5$?","options":["(7, 0)","(3, -2)","(3, 2)","(1, 1)"],"answer":"(3, -2)","hint":"Add both equations to eliminate $2y$.","explanation":"Adding $x - 2y = 7$ and $3x + 2y = 5$ gives $4x = 12 \\Rightarrow x = 3$. Substituting $x = 3$ into $x - 2y = 7$ gives $3 - 2y = 7 \\Rightarrow -2y = 4 \\Rightarrow y = -2$. So $(3, -2)$ satisfies both equations.","hasFigure":false,"subQuestions":[],"passage":""},{"id":3,"paper":1,"section":"A","source":"web","topic":"Equations Reducible to Linear Form","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q3","page":60,"difficulty":"medium","question":"Q1 (iii) $\\frac{8}{x} + 5y = 11$ and $\\frac{4}{x} + 3y = 7$ have solution ______.","options":["$(\\frac{1}{2}, -1)$","$(2, -3)$","$(\\frac{1}{4}, -3)$","$(-2, 3)$"],"answer":"$(-2, 3)$","hint":"Let $u = \\frac{1}{x}$ or multiply the second equation by $2$ and subtract from the first.","explanation":"Multiplying $\\frac{4}{x} + 3y = 7$ by $2$ gives $\\frac{8}{x} + 6y = 14$. Subtracting $\\frac{8}{x} + 5y = 11$ from this gives $y = 3$. Substituting $y = 3$ into $\\frac{4}{x} + 9 = 7$ gives $\\frac{4}{x} = -2 \\Rightarrow x = -2$. Thus the solution is $(-2, 3)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":4,"paper":1,"section":"A","source":"custom","topic":"Substitution Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q1","page":123,"difficulty":"easy","question":"Q1 (iv) If $x + 2y = 7$ and $3x + y = 6$, then $(x, y)$ is equal to ______.","options":["(1, 2)","(1, 3)","(2, 1)","(3, 1)"],"answer":"(1, 3)","hint":"Express $x = 7 - 2y$ from the first equation and substitute into the second.","explanation":"From $x + 2y = 7$, $x = 7 - 2y$. Substituting into $3x + y = 6$ gives $3(7 - 2y) + y = 6 \\Rightarrow 21 - 5y = 6 \\Rightarrow 5y = 15 \\Rightarrow y = 3$, and $x = 7 - 6 = 1$. Hence $(x, y) = (1, 3)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":5,"paper":1,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q2","page":123,"difficulty":"easy","question":"Q1 (v) If $2x + 3y = -5$ and $3x + 2y = 0$, then $x$ is equal to ______.","options":["-3","3","-2","2"],"answer":"2","hint":"Add and subtract the two symmetric equations to find $x + y$ and $x - y$.","explanation":"Adding $2x + 3y = -5$ and $3x + 2y = 0$ gives $5x + 5y = -5 \\Rightarrow x + y = -1$. Subtracting the first from the second gives $x - y = 5$. Adding $x + y = -1$ and $x - y = 5$ gives $2x = 4 \\Rightarrow x = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":6,"paper":1,"section":"A","source":"custom","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F Valid Stmt Q1","page":123,"difficulty":"medium","question":"Q1 (vi) In the following question, two statements (i) and (ii) are given. Choose the valid statement.\n(i) The sum of two numbers is 40 and their difference is 8. The numbers will be 24 and 16.\n(ii) If $x + 3y = 10$ and $x + y = 4$ then $x = 2$.","options":["Only (i)","Only (ii)","Both (i) and (ii)","Neither (i) nor (ii)"],"answer":"Only (i)","hint":"Check each statement independently by solving the pair of equations.","explanation":"For (i): $24 + 16 = 40$ and $24 - 16 = 8$, so (i) is true. For (ii): subtracting $x + y = 4$ from $x + 3y = 10$ gives $2y = 6 \\Rightarrow y = 3$, so $x = 4 - 3 = 1 \\neq 2$, making (ii) false. Therefore, Only (i) is valid.","hasFigure":false,"subQuestions":[],"passage":""},{"id":7,"paper":1,"section":"A","source":"web","topic":"Elimination Method","type":"ar","marks":1,"year":"","ref":"BNS AR Q18","page":61,"difficulty":"medium","question":"Q1 (vii) Assertion (A): $(2, -1)$ is the solution to the two equations $3x + 4y = 2$ and $7x - 2y = 16$.\nReason (R): A system of linear equations is said to be consistent and independent if there exists only one solution.","options":["Both A and R are true, and R is the correct reason for A.","Both A and R are true, but R is the incorrect reason for A.","A is true, but R is false.","A is false, but R is true."],"answer":"Both A and R are true, but R is the incorrect reason for A.","hint":"Substitute $(2, -1)$ into both equations to check A, and check whether R explains why $(2, -1)$ is the solution.","explanation":"Substituting $x = 2, y = -1$: $3(2) + 4(-1) = 6 - 4 = 2$ and $7(2) - 2(-1) = 14 + 2 = 16$, so A is true. R is a true definition of a consistent and independent system, but it does not explain why $(2, -1)$ specifically satisfies the given equations.","hasFigure":false,"subQuestions":[],"passage":""},{"id":8,"paper":1,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q1","page":79,"difficulty":"easy","question":"Q2 (i) Solve the pair of linear (simultaneous) equations by the method of elimination by substitution:\n$8x + 5y = 9$\n$3x + 2y = 4$","options":null,"answer":"$x = -2, y = 5$","hint":"Express $y$ in terms of $x$ from $3x + 2y = 4$ and substitute into $8x + 5y = 9$.","explanation":"From $3x + 2y = 4$, we get $2y = 4 - 3x \\Rightarrow y = \\frac{4 - 3x}{2}$.\nSubstituting into $8x + 5y = 9$:\n$8x + 5\\left(\\frac{4 - 3x}{2}\\right) = 9$\nMultiplying throughout by $2$:\n$16x + 20 - 15x = 18 \\Rightarrow x = 18 - 20 = -2$.\nSubstituting $x = -2$ into $y = \\frac{4 - 3x}{2}$:\n$y = \\frac{4 - 3(-2)}{2} = \\frac{10}{2} = 5$.\nTherefore, $x = -2$ and $y = 5$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":9,"paper":1,"section":"A","source":"textbook","topic":"Elimination Method","type":"long","marks":4,"year":"","ref":"Selina Ex 6(B) Q5","page":81,"difficulty":"easy","question":"Q2 (ii) For solving pair of equation, in this exercise use the method of elimination by equating coefficients:\n$y = 2x - 6; y = 0$","options":null,"answer":"$x = 3, y = 0$","hint":"Rewrite the first equation as $2x - y = 6$ and eliminate $y$ using $y = 0$.","explanation":"The given equations are:\n$2x - y = 6$ ...(i)\n$y = 0$ ...(ii)\nAdding (i) and (ii) to eliminate $y$:\n$(2x - y) + y = 6 + 0 \\Rightarrow 2x = 6 \\Rightarrow x = 3$.\nFrom (ii), $y = 0$.\nTherefore, $x = 3$ and $y = 0$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":10,"paper":1,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q6","page":79,"difficulty":"easy","question":"Q3 (i) Solve the pair of linear (simultaneous) equation by the method of elimination by substitution:\n$y = 4x - 7$\n$16x - 5y = 25$","options":null,"answer":"$x = 2\\frac{1}{2}$ (or $2.5$), $y = 3$","hint":"Substitute $y = 4x - 7$ directly into $16x - 5y = 25$.","explanation":"Given $y = 4x - 7$ ...(i) and $16x - 5y = 25$ ...(ii).\nSubstituting (i) into (ii):\n$16x - 5(4x - 7) = 25$\n$16x - 20x + 35 = 25$\n$-4x = -10 \\Rightarrow x = \\frac{10}{4} = \\frac{5}{2} = 2.5$.\nSubstituting $x = \\frac{5}{2}$ into (i):\n$y = 4\\left(\\frac{5}{2}\\right) - 7 = 10 - 7 = 3$.\nTherefore, $x = 2.5$ and $y = 3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":11,"paper":1,"section":"A","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q1","page":85,"difficulty":"medium","question":"Q3 (ii) Solve, using cross-multiplication:\n$4x + 3y = 17$\n$3x - 4y + 6 = 0$","options":null,"answer":"$x = 2, y = 3$","hint":"Rewrite $4x + 3y - 17 = 0$ so both equations are in $a_1x + b_1y + c_1 = 0$ form.","explanation":"Rewriting in standard form:\n$4x + 3y - 17 = 0$ ($a_1 = 4, b_1 = 3, c_1 = -17$)\n$3x - 4y + 6 = 0$ ($a_2 = 3, b_2 = -4, c_2 = 6$)\nBy cross-multiplication:\n$\\frac{x}{3(6) - (-4)(-17)} = \\frac{y}{(-17)(3) - 6(4)} = \\frac{1}{4(-4) - 3(3)}$\n$\\frac{x}{18 - 68} = \\frac{y}{-51 - 24} = \\frac{1}{-16 - 9}$\n$\\frac{x}{-50} = \\frac{y}{-75} = \\frac{1}{-25}$\n$\\therefore x = \\frac{-50}{-25} = 2$ and $y = \\frac{-75}{-25} = 3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":12,"paper":1,"section":"B","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q2","page":85,"difficulty":"medium","question":"Q4 (i) Solve, using cross-multiplication:\n$3x + 4y = 11$\n$2x + 3y = 8$","options":null,"answer":"$x = 1, y = 2$","hint":"Convert both equations to $ax + by + c = 0$ form before applying the cross-multiplication formula.","explanation":"Rewriting in standard form:\n$3x + 4y - 11 = 0$ and $2x + 3y - 8 = 0$.\nBy cross-multiplication:\n$\\frac{x}{4(-8) - 3(-11)} = \\frac{y}{(-11)(2) - (-8)(3)} = \\frac{1}{3(3) - 2(4)}$\n$\\frac{x}{-32 + 33} = \\frac{y}{-22 + 24} = \\frac{1}{9 - 8}$\n$\\frac{x}{1} = \\frac{y}{2} = \\frac{1}{1}$\n$\\therefore x = 1$ and $y = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":13,"paper":1,"section":"B","source":"textbook","topic":"Equations Reducible to Linear Form","type":"short","marks":3,"year":"","ref":"Selina Ex 6(D) Q2","page":87,"difficulty":"medium","question":"Q4 (ii) Solve the pairs of equations:\n$\\frac{3}{x} + \\frac{2}{y} = 10$\n$\\frac{9}{x} - \\frac{7}{y} = 10.5$","options":null,"answer":"$x = \\frac{3}{7}, y = \\frac{2}{3}$","hint":"Substitute $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$ to form linear equations in $u$ and $v$.","explanation":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$. The equations become:\n$3u + 2v = 10$ ...(i)\n$9u - 7v = 10.5$ ...(ii)\nMultiplying (i) by $3$: $9u + 6v = 30$ ...(iii)\nSubtracting (ii) from (iii):\n$13v = 19.5 \\Rightarrow v = \\frac{19.5}{13} = 1.5 = \\frac{3}{2}$.\nSubstituting $v = \\frac{3}{2}$ into (i): $3u + 3 = 10 \\Rightarrow u = \\frac{7}{3}$.\nHence, $x = \\frac{1}{u} = \\frac{3}{7}$ and $y = \\frac{1}{v} = \\frac{2}{3}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":14,"paper":1,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(E) Q1","page":90,"difficulty":"medium","question":"Q4 (iii) The ratio of two numbers is $\\frac{2}{3}$. If 2 is subtracted from the first and 8 from the second, the ratio becomes the reciprocal of the original ratio. Find the numbers.","options":null,"answer":"$8$ and $12$","hint":"Let the numbers be $x$ and $y$. Set $\\frac{x}{y} = \\frac{2}{3}$ and $\\frac{x - 2}{y - 8} = \\frac{3}{2}$.","explanation":"Let the two numbers be $x$ and $y$.\nAccording to the problem:\n$\\frac{x}{y} = \\frac{2}{3} \\Rightarrow 3x - 2y = 0$ ...(i)\n$\\frac{x - 2}{y - 8} = \\frac{3}{2} \\Rightarrow 2x - 4 = 3y - 24 \\Rightarrow 2x - 3y = -20$ ...(ii)\nMultiplying (i) by $3$ and (ii) by $2$:\n$9x - 6y = 0$\n$4x - 6y = -40$\nSubtracting the second from the first: $5x = 40 \\Rightarrow x = 8$.\nSubstituting $x = 8$ into (i): $3(8) - 2y = 0 \\Rightarrow y = 12$.\nTherefore, the numbers are $8$ and $12$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":15,"paper":1,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(E) Q5","page":90,"difficulty":"easy","question":"Q5 (i) The sum of two numbers is 8 and the difference of their squares is 32. Find the numbers.","options":null,"answer":"$6$ and $2$","hint":"Use $x^2 - y^2 = (x + y)(x - y)$.","explanation":"Let the two numbers be $x$ and $y$ ($x > y$).\nGiven: $x + y = 8$ ...(i)\nand $x^2 - y^2 = 32 \\Rightarrow (x + y)(x - y) = 32$.\nSubstituting $x + y = 8$: $8(x - y) = 32 \\Rightarrow x - y = 4$ ...(ii)\nAdding (i) and (ii): $2x = 12 \\Rightarrow x = 6$.\nFrom (i): $y = 8 - 6 = 2$.\nTherefore, the numbers are $6$ and $2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":16,"paper":1,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(F) Q1","page":92,"difficulty":"medium","question":"Q5 (ii) Five years ago, A's age was four times the age of B. Five years hence, A's age will be twice the age of B. Find their present ages.","options":null,"answer":"A's present age $= 25$ years, B's present age $= 10$ years","hint":"Let present ages be $x$ and $y$. Form equations for $(x - 5, y - 5)$ and $(x + 5, y + 5)$.","explanation":"Let the present ages of A and B be $x$ years and $y$ years respectively.\nFive years ago: $x - 5 = 4(y - 5) \\Rightarrow x - 4y = -15$ ...(i)\nFive years hence: $x + 5 = 2(y + 5) \\Rightarrow x - 2y = 5$ ...(ii)\nSubtracting (i) from (ii): $2y = 20 \\Rightarrow y = 10$.\nSubstituting $y = 10$ into (ii): $x - 20 = 5 \\Rightarrow x = 25$.\nTherefore, A's present age is $25$ years and B's present age is $10$ years.","hasFigure":false,"subQuestions":[],"passage":""},{"id":17,"paper":1,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(G) Q1","page":94,"difficulty":"hard","question":"Q5 (iii) Rohit says to Ajay, “Give me hundred, I shall then become twice as rich as you.” Ajay replies, “if you give me ten, I shall be six times as rich as you.” How much does each have originally?","options":null,"answer":"Rohit has Rs. $40$ and Ajay has Rs. $170$","hint":"Let Rohit have Rs. $x$ and Ajay have Rs. $y$. Model both transfers carefully.","explanation":"Let Rohit have Rs. $x$ and Ajay have Rs. $y$ originally.\nCase 1: $x + 100 = 2(y - 100) \\Rightarrow x - 2y = -300$ ...(i)\nCase 2: $y + 10 = 6(x - 10) \\Rightarrow 6x - y = 70$ ...(ii)\nMultiplying (ii) by $2$: $12x - 2y = 140$ ...(iii)\nSubtracting (i) from (iii): $11x = 440 \\Rightarrow x = 40$.\nSubstituting $x = 40$ into (ii): $6(40) - y = 70 \\Rightarrow y = 240 - 70 = 170$.\nThus, Rohit has Rs. $40$ and Ajay has Rs. $170$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":18,"paper":2,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q4","page":60,"difficulty":"easy","question":"Q1 (i) The sum of 2 numbers is 15, and their difference is 3. Therefore, the numbers are ______.","options":["(17, -2)","(8, 7)","(9, 6)","(6, 9)"],"answer":"(9, 6)","hint":"Solve $x + y = 15$ and $x - y = 3$.","explanation":"Let the numbers be $x$ and $y$ ($x > y$). Then $x + y = 15$ and $x - y = 3$. Adding gives $2x = 18 \\Rightarrow x = 9$, and $y = 15 - 9 = 6$. Thus the numbers are $(9, 6)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":19,"paper":2,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q5","page":60,"difficulty":"easy","question":"Q1 (ii) The sum of 2 numbers is 36. One number is twice the other. Therefore, the numbers are ______.","options":["(19, 17)","(6, 30)","(26, 10)","(12, 24)"],"answer":"(12, 24)","hint":"Set $x + y = 36$ and $y = 2x$.","explanation":"Let the smaller number be $x$ and the larger be $y = 2x$. Then $x + 2x = 36 \\Rightarrow 3x = 36 \\Rightarrow x = 12$, so $y = 24$. The numbers are $(12, 24)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":20,"paper":2,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q6","page":60,"difficulty":"easy","question":"Q1 (iii) The sum of 2 numbers is 75. If one exceeds the other by 13, the numbers are ______.","options":["(45, 30)","(44, 31)","(40, 35)","(41, 34)"],"answer":"(44, 31)","hint":"Solve $x + y = 75$ and $x - y = 13$.","explanation":"Adding $x + y = 75$ and $x - y = 13$ gives $2x = 88 \\Rightarrow x = 44$, and $y = 75 - 44 = 31$. Hence the numbers are $(44, 31)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":21,"paper":2,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q3","page":123,"difficulty":"easy","question":"Q1 (iv) If $34x + 43y = -9$, $43x + 34y = 9$, then $x + y$ is equal to ______.","options":["0","18","9","2"],"answer":"0","hint":"Add the two equations directly.","explanation":"Adding $34x + 43y = -9$ and $43x + 34y = 9$ gives $77x + 77y = 0 \\Rightarrow 77(x + y) = 0 \\Rightarrow x + y = 0$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":22,"paper":2,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q4","page":123,"difficulty":"easy","question":"Q1 (v) If $x + y = 5$ and $x - y = 3$ then $3x + 2y$ is equal to ______.","options":["14","10","5","-5"],"answer":"14","hint":"First find $x$ and $y$, then evaluate $3x + 2y$.","explanation":"Adding $x + y = 5$ and $x - y = 3$ gives $2x = 8 \\Rightarrow x = 4$, so $y = 1$. Therefore, $3x + 2y = 3(4) + 2(1) = 12 + 2 = 14$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":23,"paper":2,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F Valid Stmt Q2","page":123,"difficulty":"medium","question":"Q1 (vi) In the following question, two statements (i) and (ii) are given. Choose the valid statement.\n(i) If $77x + 63y = 123$ and $63x + 77y = 17$ then $x + y = 5$.\n(ii) $3x + 2y = 7$ and $2x + 3y = 8$ gives $x = 2, y = 1$.","options":["Only (i)","Only (ii)","Both (i) and (ii)","Neither (i) nor (ii)"],"answer":"Neither (i) nor (ii)","hint":"Add the two equations in (i) and substitute $(2, 1)$ into (ii).","explanation":"For (i): adding gives $140(x + y) = 140 \\Rightarrow x + y = 1 \\neq 5$ (false). For (ii): substituting $x = 2, y = 1$ into $2x + 3y = 8$ gives $4 + 3 = 7 \\neq 8$ (false). Thus, Neither (i) nor (ii) is valid.","hasFigure":false,"subQuestions":[],"passage":""},{"id":24,"paper":2,"section":"A","source":"web","topic":"Substitution Method","type":"ar","marks":1,"year":"","ref":"BNS AR Q19","page":61,"difficulty":"medium","question":"Q1 (vii) Assertion (A): If $x = 2k$ and $y = k - 1$ is a solution of $3x - 5y = 7$, then $k = 2$.\nReason (R): A linear equation in 2 variables has infinitely many solutions.","options":["Both A and R are true, and R is the correct reason for A.","Both A and R are true, but R is the incorrect reason for A.","A is true, but R is false.","A is false, but R is true."],"answer":"Both A and R are true, but R is the incorrect reason for A.","hint":"Substitute $x = 2k$ and $y = k - 1$ into $3x - 5y = 7$ to find $k$.","explanation":"Substituting $x = 2k$ and $y = k - 1$ into $3x - 5y = 7$ gives $6k - 5(k - 1) = 7 \\Rightarrow k + 5 = 7 \\Rightarrow k = 2$, so A is true. R is also true, as a single linear equation in two variables has infinitely many solutions, but R does not explain why $k = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":25,"paper":2,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q3","page":79,"difficulty":"easy","question":"Q2 (i) Solve the pair of linear (simultaneous) equations by the method of elimination by substitution:\n$2x + 3y = 8$,\n$2x = 2 + 3y$","options":null,"answer":"$x = 2\\frac{1}{2}$ (or $2.5$), $y = 1$","hint":"Substitute $2x = 2 + 3y$ directly into $2x + 3y = 8$.","explanation":"Given $2x + 3y = 8$ ...(i) and $2x = 2 + 3y$ ...(ii).\nSubstituting $2x = 2 + 3y$ into (i):\n$(2 + 3y) + 3y = 8 \\Rightarrow 6y = 6 \\Rightarrow y = 1$.\nSubstituting $y = 1$ into (ii):\n$2x = 2 + 3(1) = 5 \\Rightarrow x = \\frac{5}{2} = 2.5$.\nTherefore, $x = 2.5$ and $y = 1$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":26,"paper":2,"section":"A","source":"textbook","topic":"Elimination Method","type":"long","marks":4,"year":"","ref":"Selina Ex 6(B) Q10","page":81,"difficulty":"medium","question":"Q2 (ii) For solving pair of equation, in this exercise use the method of elimination by equating coefficients:\n$41x + 53y = 135$\n$53x + 41y = 147$","options":null,"answer":"$x = 2, y = 1$","hint":"First add both equations to get $x + y$, then subtract them to get $x - y$.","explanation":"Given:\n$41x + 53y = 135$ ...(i)\n$53x + 41y = 147$ ...(ii)\nAdding (i) and (ii): $94x + 94y = 282 \\Rightarrow x + y = 3$ ...(iii)\nSubtracting (i) from (ii): $12x - 12y = 12 \\Rightarrow x - y = 1$ ...(iv)\nAdding (iii) and (iv): $2x = 4 \\Rightarrow x = 2$.\nFrom (iii): $y = 3 - 2 = 1$.\nTherefore, $x = 2$ and $y = 1$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":27,"paper":2,"section":"A","source":"textbook","topic":"Elimination Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(B) Q3","page":81,"difficulty":"medium","question":"Q3 (i) For solving pair of equation, in this exercise use the method of elimination by equating coefficients:\n$\\frac{5y}{2} - \\frac{x}{3} = 8$\n$\\frac{y}{2} + \\frac{5x}{3} = 12$","options":null,"answer":"$x = 6, y = 4$","hint":"Clear denominators by multiplying each equation by $6$, then equate coefficients.","explanation":"Multiplying both equations by $6$:\n$-2x + 15y = 48$ ...(i)\n$10x + 3y = 72$ ...(ii)\nMultiplying (i) by $5$: $-10x + 75y = 240$ ...(iii)\nAdding (ii) and (iii): $78y = 312 \\Rightarrow y = 4$.\nSubstituting $y = 4$ into (ii): $10x + 12 = 72 \\Rightarrow 10x = 60 \\Rightarrow x = 6$.\nTherefore, $x = 6$ and $y = 4$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":28,"paper":2,"section":"A","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q3","page":85,"difficulty":"medium","question":"Q3 (ii) Solve, using cross-multiplication:\n$6x + 7y - 11 = 0$\n$5x + 2y = 13$","options":null,"answer":"$x = 3, y = -1$","hint":"Rewrite $5x + 2y = 13$ as $5x + 2y - 13 = 0$.","explanation":"Rewriting in standard form:\n$6x + 7y - 11 = 0$ and $5x + 2y - 13 = 0$.\nBy cross-multiplication:\n$\\frac{x}{7(-13) - 2(-11)} = \\frac{y}{(-11)(5) - (-13)(6)} = \\frac{1}{6(2) - 5(7)}$\n$\\frac{x}{-91 + 22} = \\frac{y}{-55 + 78} = \\frac{1}{12 - 35}$\n$\\frac{x}{-69} = \\frac{y}{23} = \\frac{1}{-23}$\n$\\therefore x = \\frac{-69}{-23} = 3$ and $y = \\frac{23}{-23} = -1$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":29,"paper":2,"section":"B","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q4","page":85,"difficulty":"medium","question":"Q4 (i) Solve, using cross-multiplication:\n$5x + 4y + 14 = 0$\n$3x = -10 - 4y$","options":null,"answer":"$x = -2, y = -1$","hint":"Rewrite $3x = -10 - 4y$ as $3x + 4y + 10 = 0$.","explanation":"Rewriting in standard form:\n$5x + 4y + 14 = 0$ and $3x + 4y + 10 = 0$.\nBy cross-multiplication:\n$\\frac{x}{4(10) - 4(14)} = \\frac{y}{14(3) - 10(5)} = \\frac{1}{5(4) - 3(4)}$\n$\\frac{x}{40 - 56} = \\frac{y}{42 - 50} = \\frac{1}{20 - 12}$\n$\\frac{x}{-16} = \\frac{y}{-8} = \\frac{1}{8}$\n$\\therefore x = \\frac{-16}{8} = -2$ and $y = \\frac{-8}{8} = -1$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":30,"paper":2,"section":"B","source":"textbook","topic":"Equations Reducible to Linear Form","type":"short","marks":3,"year":"","ref":"Selina Ex 6(D) Q3","page":87,"difficulty":"medium","question":"Q4 (ii) Solve:\n$5x + \\frac{8}{y} = 19$\n$3x - \\frac{4}{y} = 7$","options":null,"answer":"$x = 3, y = 2$","hint":"Let $v = \\frac{1}{y}$ and eliminate $v$ by multiplying the second equation by $2$.","explanation":"Let $v = \\frac{1}{y}$. The equations become:\n$5x + 8v = 19$ ...(i)\n$3x - 4v = 7$ ...(ii)\nMultiplying (ii) by $2$: $6x - 8v = 14$ ...(iii)\nAdding (i) and (iii): $11x = 33 \\Rightarrow x = 3$.\nSubstituting $x = 3$ into (i): $15 + 8v = 19 \\Rightarrow 8v = 4 \\Rightarrow v = \\frac{1}{2}$.\nHence, $x = 3$ and $y = \\frac{1}{v} = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":31,"paper":2,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(E) Q3","page":90,"difficulty":"medium","question":"Q4 (iii) When the greater of the two numbers increased by 1 divides the sum of the numbers, the result is $\\frac{3}{2}$. When the difference of these numbers is divided by the smaller, the result is $\\frac{1}{2}$. Find the numbers.","options":null,"answer":"$9$ and $6$","hint":"Let the greater number be $x$ and smaller be $y$. Form $\\frac{x + y}{x + 1} = \\frac{3}{2}$ and $\\frac{x - y}{y} = \\frac{1}{2}$.","explanation":"Let the greater number be $x$ and the smaller number be $y$.\nCondition 1: $\\frac{x + y}{x + 1} = \\frac{3}{2} \\Rightarrow 2x + 2y = 3x + 3 \\Rightarrow -x + 2y = 3$ ...(i)\nCondition 2: $\\frac{x - y}{y} = \\frac{1}{2} \\Rightarrow 2x - 2y = y \\Rightarrow 2x - 3y = 0$ ...(ii)\nMultiplying (i) by $2$: $-2x + 4y = 6$ ...(iii)\nAdding (ii) and (iii): $y = 6$, and $2x = 3(6) = 18 \\Rightarrow x = 9$.\nTherefore, the numbers are $9$ and $6$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":32,"paper":2,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(E) Q8","page":90,"difficulty":"medium","question":"Q5 (i) If the numerator of a fraction is increased by 2 and denominator is decreased by 1, it becomes $\\frac{2}{3}$. If the numerator is increased by 1 and denominator is increased by 2, it becomes $\\frac{1}{3}$. Find the fraction.","options":null,"answer":"$\\frac{2}{7}$","hint":"Let the fraction be $\\frac{x}{y}$ and form two linear equations.","explanation":"Let the fraction be $\\frac{x}{y}$.\nCondition 1: $\\frac{x + 2}{y - 1} = \\frac{2}{3} \\Rightarrow 3x + 6 = 2y - 2 \\Rightarrow 3x - 2y = -8$ ...(i)\nCondition 2: $\\frac{x + 1}{y + 2} = \\frac{1}{3} \\Rightarrow 3x + 3 = y + 2 \\Rightarrow 3x - y = -1$ ...(ii)\nSubtracting (i) from (ii): $y = 7$.\nSubstituting $y = 7$ into (ii): $3x - 7 = -1 \\Rightarrow 3x = 6 \\Rightarrow x = 2$.\nTherefore, the fraction is $\\frac{2}{7}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":33,"paper":2,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(F) Q3","page":92,"difficulty":"medium","question":"Q5 (ii) Four years ago, a mother was four times as old as her daughter. Six years later, the mother will be two and a half times as old as her daughter at that time. Find the present ages of the mother and her daughter.","options":null,"answer":"Mother's age $= 44$ years, Daughter's age $= 14$ years","hint":"Let present ages be $x$ and $y$. Note that two and a half times is $\\frac{5}{2}$.","explanation":"Let the present ages of the mother and daughter be $x$ years and $y$ years respectively.\nFour years ago: $x - 4 = 4(y - 4) \\Rightarrow x - 4y = -12$ ...(i)\nSix years later: $x + 6 = \\frac{5}{2}(y + 6) \\Rightarrow 2x + 12 = 5y + 30 \\Rightarrow 2x - 5y = 18$ ...(ii)\nMultiplying (i) by $2$: $2x - 8y = -24$ ...(iii)\nSubtracting (iii) from (ii): $3y = 42 \\Rightarrow y = 14$.\nSubstituting $y = 14$ into (i): $x - 56 = -12 \\Rightarrow x = 44$.\nTherefore, the mother's present age is $44$ years and the daughter's present age is $14$ years.","hasFigure":false,"subQuestions":[],"passage":""},{"id":34,"paper":2,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(G) Q3","page":94,"difficulty":"hard","question":"Q5 (iii) Seven times a two digit number is equal to four times the number obtained by reversing the digits. If the difference between the digits is 3 find the number.","options":null,"answer":"$36$","hint":"Let the two-digit number be $10x + y$. Use $7(10x + y) = 4(10y + x)$.","explanation":"Let the tens digit be $x$ and the units digit be $y$. The original number is $10x + y$ and the reversed number is $10y + x$.\nGiven: $7(10x + y) = 4(10y + x) \\Rightarrow 70x + 7y = 40y + 4x \\Rightarrow 66x = 33y \\Rightarrow y = 2x$ ...(i)\nSince $y = 2x > x$, the difference between the digits is $y - x = 3$ ...(ii)\nSubstituting $y = 2x$ into (ii): $2x - x = 3 \\Rightarrow x = 3$, so $y = 6$.\nTherefore, the two-digit number is $36$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":35,"paper":3,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q7","page":60,"difficulty":"easy","question":"Q1 (i) One number is 6 times the other. If their difference is 90, the numbers are ______.","options":["(12, 72)","(13, 78)","(18, 108)","(10, 100)"],"answer":"(18, 108)","hint":"Let the smaller number be $x$ and the larger be $y = 6x$. Solve $y - x = 90$.","explanation":"Let the numbers be $x$ and $y$ with $y = 6x$. Given $y - x = 90 \\Rightarrow 6x - x = 90 \\Rightarrow 5x = 90 \\Rightarrow x = 18$, so $y = 6(18) = 108$. The numbers are $(18, 108)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":36,"paper":3,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q8","page":60,"difficulty":"medium","question":"Q1 (ii) The sum of the digits of a two-digit number is 9. If 27 is added to it, the digits of the number get reversed. The number is ______.","options":["27","72","45","36"],"answer":"36","hint":"Set $x + y = 9$ and $(10x + y) + 27 = 10y + x$.","explanation":"Let the number be $10x + y$. Given $x + y = 9$ and $10x + y + 27 = 10y + x \\Rightarrow 9y - 9x = 27 \\Rightarrow y - x = 3$. Adding gives $2y = 12 \\Rightarrow y = 6, x = 3$. Thus the number is $36$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":37,"paper":3,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q9","page":60,"difficulty":"medium","question":"Q1 (iii) Ameena has 40 coins of ₹2 and ₹5. The amount of her money is ₹116. Find the number of ₹2 and ₹5 coins.","options":["20, 20","30, 10","25, 15","28, 12"],"answer":"28, 12","hint":"Solve $x + y = 40$ and $2x + 5y = 116$.","explanation":"Let the number of ₹2 and ₹5 coins be $x$ and $y$ respectively. Then $x + y = 40$ and $2x + 5y = 116$. Multiplying the first by $2$ gives $2x + 2y = 80$. Subtracting gives $3y = 36 \\Rightarrow y = 12$, so $x = 28$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":38,"paper":3,"section":"A","source":"custom","topic":"Substitution Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q5","page":123,"difficulty":"easy","question":"Q1 (iv) If $x = 2 - y$ and $2y = x - 11$ then the value of $y$ is ______.","options":["-5","5","-3","3"],"answer":"-3","hint":"Substitute $x = 2 - y$ into $2y = x - 11$.","explanation":"Substituting $x = 2 - y$ into $2y = x - 11$ gives $2y = (2 - y) - 11 \\Rightarrow 3y = -9 \\Rightarrow y = -3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":39,"paper":3,"section":"A","source":"custom","topic":"Equations Reducible to Linear Form","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q6","page":123,"difficulty":"medium","question":"Q1 (v) If $\\frac{2}{x} + \\frac{3}{y} = 13$ and $\\frac{5}{x} - \\frac{4}{y} = -2$ then $(x, y)$ is equal to ______.","options":["$(\\frac{1}{2}, \\frac{1}{3})$","$(\\frac{1}{3}, \\frac{1}{2})$","$(\\frac{1}{2}, -\\frac{1}{3})$","$(\\frac{1}{3}, -\\frac{1}{2})$"],"answer":"$(\\frac{1}{2}, \\frac{1}{3})$","hint":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$ and solve $2u + 3v = 13$, $5u - 4v = -2$.","explanation":"Putting $u = \\frac{1}{x}, v = \\frac{1}{y}$ gives $2u + 3v = 13$ and $5u - 4v = -2$. Multiplying by $4$ and $3$ respectively gives $8u + 12v = 52$ and $15u - 12v = -6$. Adding gives $23u = 46 \\Rightarrow u = 2$, so $v = 3$. Hence $(x, y) = (\\frac{1}{2}, \\frac{1}{3})$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":40,"paper":3,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F Valid Stmt Q3","page":123,"difficulty":"medium","question":"Q1 (vi) In the following question, two statements (i) and (ii) are given. Choose the valid statement.\n(i) The solution of $3x + 4y = 25$ and $4x + 5y = 32$ is $x = 2, y = 1$.\n(ii) $x = 1, y = 1$ is a solution of $ax + by = a + b$.","options":["Only (i)","Only (ii)","Both (i) and (ii)","Neither (i) nor (ii)"],"answer":"Only (ii)","hint":"Substitute the given $(x, y)$ values into the equations in each statement.","explanation":"For (i): $3(2) + 4(1) = 10 \\neq 25$ (false). For (ii): substituting $x = 1, y = 1$ into $ax + by$ gives $a(1) + b(1) = a + b$ (true). Thus Only (ii) is valid.","hasFigure":false,"subQuestions":[],"passage":""},{"id":41,"paper":3,"section":"A","source":"web","topic":"Substitution Method","type":"ar","marks":1,"year":"","ref":"BNS AR Q20","page":61,"difficulty":"medium","question":"Q1 (vii) Assertion (A): The graph of equation $2x - y = 1$ passes through the point $(2, 3)$.\nReason (R): Every point lying on the graph of $2x - y = 1$ is not a solution of $2x - y = 1$.","options":["Both A and R are true, and R is the correct reason for A.","Both A and R are true, but R is the incorrect reason for A.","A is true, but R is false.","A is false, but R is true."],"answer":"A is true, but R is false.","hint":"Check if $(2, 3)$ satisfies $2x - y = 1$, and recall the relationship between points on a line and solutions of its equation.","explanation":"Substituting $(2, 3)$ into $2x - y = 1$ gives $2(2) - 3 = 1$, so the graph passes through $(2, 3)$ and A is true. However, every point on the graph of an equation IS a solution of the equation, so R is false.","hasFigure":false,"subQuestions":[],"passage":""},{"id":42,"paper":3,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q7","page":79,"difficulty":"easy","question":"Q2 (i) Solve the pair of linear (simultaneous) equation by the method of elimination by substitution:\n$2x + 7y = 39$\n$3x + 5y = 31$","options":null,"answer":"$x = 2, y = 5$","hint":"Express $x = \\frac{39 - 7y}{2}$ from the first equation and substitute into the second.","explanation":"From $2x + 7y = 39$, we get $x = \\frac{39 - 7y}{2}$.\nSubstituting into $3x + 5y = 31$:\n$3\\left(\\frac{39 - 7y}{2}\\right) + 5y = 31$\n$117 - 21y + 10y = 62 \\Rightarrow -11y = -55 \\Rightarrow y = 5$.\nThen $x = \\frac{39 - 7(5)}{2} = \\frac{4}{2} = 2$.\nTherefore, $x = 2$ and $y = 5$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":43,"paper":3,"section":"A","source":"textbook","topic":"Equations Reducible to Linear Form","type":"long","marks":4,"year":"","ref":"Selina Ex 6(D) Q1","page":87,"difficulty":"medium","question":"Q2 (ii) Solve:\n$\\frac{9}{x} - \\frac{4}{y} = 8$\n$\\frac{13}{x} + \\frac{7}{y} = 101$","options":null,"answer":"$x = \\frac{1}{4}, y = \\frac{1}{7}$","hint":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$, then eliminate $v$.","explanation":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$. The equations become:\n$9u - 4v = 8$ ...(i)\n$13u + 7v = 101$ ...(ii)\nMultiplying (i) by $7$ and (ii) by $4$:\n$63u - 28v = 56$\n$52u + 28v = 404$\nAdding both: $115u = 460 \\Rightarrow u = 4$.\nSubstituting $u = 4$ into (i): $36 - 4v = 8 \\Rightarrow 4v = 28 \\Rightarrow v = 7$.\nHence, $x = \\frac{1}{4}$ and $y = \\frac{1}{7}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":44,"paper":3,"section":"A","source":"textbook","topic":"Elimination Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(B) Q7","page":81,"difficulty":"medium","question":"Q3 (i) For solving pair of equation, in this exercise use the method of elimination by equating coefficients:\n$3 - (x - 5) = y + 2$\n$2(x + y) = 4 - 3y$","options":null,"answer":"$x = \\frac{26}{3}, y = -\\frac{8}{3}$","hint":"Simplify both equations into $ax + by = c$ form first.","explanation":"Simplifying the first equation:\n$3 - x + 5 = y + 2 \\Rightarrow x + y = 6$ ...(i)\nSimplifying the second equation:\n$2x + 2y = 4 - 3y \\Rightarrow 2x + 5y = 4$ ...(ii)\nMultiplying (i) by $2$: $2x + 2y = 12$ ...(iii)\nSubtracting (iii) from (ii): $3y = -8 \\Rightarrow y = -\\frac{8}{3}$.\nFrom (i): $x = 6 - \\left(-\\frac{8}{3}\\right) = \\frac{26}{3}$.\nTherefore, $x = 8\\frac{2}{3}$ and $y = -2\\frac{2}{3}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":45,"paper":3,"section":"A","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q5","page":85,"difficulty":"medium","question":"Q3 (ii) Solve, using cross-multiplication:\n$x - y + 2 = 0$\n$7x + 9y = 130$","options":null,"answer":"$x = 7, y = 9$","hint":"Rewrite the second equation as $7x + 9y - 130 = 0$.","explanation":"Standard form: $x - y + 2 = 0$ and $7x + 9y - 130 = 0$.\nBy cross-multiplication:\n$\\frac{x}{(-1)(-130) - 9(2)} = \\frac{y}{2(7) - (-130)(1)} = \\frac{1}{1(9) - 7(-1)}$\n$\\frac{x}{130 - 18} = \\frac{y}{14 + 130} = \\frac{1}{9 + 7}$\n$\\frac{x}{112} = \\frac{y}{144} = \\frac{1}{16}$\n$\\therefore x = \\frac{112}{16} = 7$ and $y = \\frac{144}{16} = 9$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":46,"paper":3,"section":"B","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q6","page":85,"difficulty":"medium","question":"Q4 (i) Solve, using cross-multiplication:\n$4x - y = 5$\n$5y - 4x = 7$","options":null,"answer":"$x = 2, y = 3$","hint":"Rewrite both in $ax + by + c = 0$ form: $4x - y - 5 = 0$ and $-4x + 5y - 7 = 0$.","explanation":"Standard form: $4x - y - 5 = 0$ and $-4x + 5y - 7 = 0$.\nBy cross-multiplication:\n$\\frac{x}{(-1)(-7) - 5(-5)} = \\frac{y}{(-5)(-4) - (-7)(4)} = \\frac{1}{4(5) - (-4)(-1)}$\n$\\frac{x}{7 + 25} = \\frac{y}{20 + 28} = \\frac{1}{20 - 4}$\n$\\frac{x}{32} = \\frac{y}{48} = \\frac{1}{16}$\n$\\therefore x = \\frac{32}{16} = 2$ and $y = \\frac{48}{16} = 3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":47,"paper":3,"section":"B","source":"textbook","topic":"Equations Reducible to Linear Form","type":"short","marks":3,"year":"","ref":"Selina Ex 6(D) Q5","page":88,"difficulty":"hard","question":"Q4 (ii) Solve:\n$\\frac{3}{x} - \\frac{2}{y} = 0$ and $\\frac{2}{x} + \\frac{5}{y} = 19$. Hence, find '$a$' if $y = ax + 3$.","options":null,"answer":"$x = \\frac{1}{2}, y = \\frac{1}{3}, a = -\\frac{16}{3}$","hint":"Substitute $u = \\frac{1}{x}, v = \\frac{1}{y}$ to find $x$ and $y$, then plug them into $y = ax + 3$.","explanation":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$. Then:\n$3u - 2v = 0 \\Rightarrow u = \\frac{2v}{3}$ ...(i)\n$2u + 5v = 19$ ...(ii)\nSubstituting (i) into (ii): $\\frac{4v}{3} + 5v = 19 \\Rightarrow \\frac{19v}{3} = 19 \\Rightarrow v = 3$.\nThen $u = \\frac{2(3)}{3} = 2$.\nSo $x = \\frac{1}{2}$ and $y = \\frac{1}{3}$.\nSubstituting into $y = ax + 3$: $\\frac{1}{3} = a\\left(\\frac{1}{2}\\right) + 3 \\Rightarrow \\frac{a}{2} = \\frac{1}{3} - 3 = -\\frac{8}{3} \\Rightarrow a = -\\frac{16}{3}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":48,"paper":3,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(E) Q6","page":90,"difficulty":"medium","question":"Q4 (iii) The difference between two positive numbers $x$ and $y$ ($x > y$) is 4 and the difference between their reciprocals is $\\frac{4}{21}$. Find the numbers.","options":null,"answer":"$7$ and $3$","hint":"Since $x > y > 0$, $\\frac{1}{y} > \\frac{1}{x}$, so $\\frac{1}{y} - \\frac{1}{x} = \\frac{4}{21}$.","explanation":"Given $x - y = 4$ ...(i) and $\\frac{1}{y} - \\frac{1}{x} = \\frac{4}{21} \\Rightarrow \\frac{x - y}{xy} = \\frac{4}{21}$.\nSubstituting $x - y = 4$: $\\frac{4}{xy} = \\frac{4}{21} \\Rightarrow xy = 21$.\nNow $(x + y)^2 = (x - y)^2 + 4xy = 4^2 + 4(21) = 16 + 84 = 100$.\nSince $x, y > 0$, $x + y = 10$ ...(ii)\nAdding (i) and (ii): $2x = 14 \\Rightarrow x = 7$, and $y = 10 - 7 = 3$.\nTherefore, the numbers are $7$ and $3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":49,"paper":3,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(E) Q11","page":90,"difficulty":"medium","question":"Q5 (i) A fraction becomes $\\frac{1}{2}$ if 5 is subtracted from its numerator and 3 is subtracted from its denominator. If the denominator of this fraction is 5 more than its numerator, find the fraction.","options":null,"answer":"$\\frac{12}{17}$","hint":"Let the fraction be $\\frac{x}{y}$ with $y = x + 5$ and $\\frac{x - 5}{y - 3} = \\frac{1}{2}$.","explanation":"Let the fraction be $\\frac{x}{y}$.\nGiven: $y = x + 5$ ...(i)\nand $\\frac{x - 5}{y - 3} = \\frac{1}{2} \\Rightarrow 2x - 10 = y - 3 \\Rightarrow 2x - y = 7$ ...(ii)\nSubstituting (i) into (ii): $2x - (x + 5) = 7 \\Rightarrow x = 12$.\nThen $y = 12 + 5 = 17$.\nTherefore, the fraction is $\\frac{12}{17}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":50,"paper":3,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(F) Q5","page":92,"difficulty":"medium","question":"Q5 (ii) The annual incomes of A and B are in the ratio $3 : 4$ and their annual expenditures are in the ratio $5 : 7$. If each saves Rs. $5000$; find their annual incomes.","options":null,"answer":"A's income $= \\text{Rs. } 30,000$, B's income $= \\text{Rs. } 40,000$","hint":"Let incomes be $3x, 4x$ and expenditures be $5y, 7y$. Use $\\text{Income} - \\text{Expenditure} = \\text{Savings}$.","explanation":"Let the annual incomes of A and B be Rs. $3x$ and Rs. $4x$, and their expenditures be Rs. $5y$ and Rs. $7y$.\nThen $3x - 5y = 5000$ ...(i)\nand $4x - 7y = 5000$ ...(ii)\nMultiplying (i) by $4$ and (ii) by $3$:\n$12x - 20y = 20000$\n$12x - 21y = 15000$\nSubtracting: $y = 5000$.\nSubstituting into (i): $3x - 25000 = 5000 \\Rightarrow 3x = 30000 \\Rightarrow x = 10000$.\nThus, A's annual income $= 3(10000) = \\text{Rs. } 30,000$ and B's annual income $= 4(10000) = \\text{Rs. } 40,000$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":51,"paper":3,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(G) Q5","page":94,"difficulty":"hard","question":"Q5 (iii) The sum of digits of a two digit number is 11. If the digit at ten's place is increased by 5 and the digit at unit place is decreased by 5, the digits of the number are found to be reversed. Find the original number.","options":null,"answer":"$38$","hint":"Let tens digit be $x$ and units digit be $y$. After the change, the new tens digit equals $y$ and new units digit equals $x$.","explanation":"Let the tens digit be $x$ and the units digit be $y$. The original number is $10x + y$.\nGiven: $x + y = 11$ ...(i)\nWhen $x$ is increased by $5$ and $y$ is decreased by $5$, the digits reverse, so:\n$x + 5 = y$ (and $y - 5 = x$) $\\Rightarrow y - x = 5$ ...(ii)\nAdding (i) and (ii): $2y = 16 \\Rightarrow y = 8$.\nFrom (i): $x = 11 - 8 = 3$.\nTherefore, the original number is $38$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":52,"paper":4,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q10","page":60,"difficulty":"easy","question":"Q1 (i) Mother’s age is 7 times her son’s age. After 2 years, she will be 5 times his age.\n$\\therefore$ Their present ages are ______.","options":["(3, 21)","(5, 35)","(4, 28)","(6, 42)"],"answer":"(4, 28)","hint":"Let son's age be $x$ and mother's age be $7x$. Set $7x + 2 = 5(x + 2)$.","explanation":"Let the son's present age be $x$ and mother's be $7x$. After $2$ years: $7x + 2 = 5(x + 2) \\Rightarrow 7x + 2 = 5x + 10 \\Rightarrow 2x = 8 \\Rightarrow x = 4$. Thus mother's age is $28$, and their present ages are $(4, 28)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":53,"paper":4,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q11","page":60,"difficulty":"medium","question":"Q1 (ii) The sum of the digits of a 2-digit number is 13. When 27 is subtracted from it, the digits get reversed. Find the number.","options":["94","49","58","85"],"answer":"85","hint":"Solve $x + y = 13$ and $(10x + y) - 27 = 10y + x$.","explanation":"Let the number be $10x + y$. Given $x + y = 13$ and $10x + y - 27 = 10y + x \\Rightarrow 9(x - y) = 27 \\Rightarrow x - y = 3$. Adding gives $2x = 16 \\Rightarrow x = 8, y = 5$. Thus the number is $85$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":54,"paper":4,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q12","page":61,"difficulty":"easy","question":"Q1 (iii) The sum of 2 numbers is 120, and their ratio is $2 : 3$. Find the numbers.","options":["(40, 80)","(50, 70)","(36, 84)","(48, 72)"],"answer":"(48, 72)","hint":"Let the numbers be $2k$ and $3k$ with $2k + 3k = 120$.","explanation":"Let the numbers be $2k$ and $3k$. Then $2k + 3k = 120 \\Rightarrow 5k = 120 \\Rightarrow k = 24$. Hence the numbers are $2(24) = 48$ and $3(24) = 72$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":55,"paper":4,"section":"A","source":"custom","topic":"Equations Reducible to Linear Form","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q7","page":123,"difficulty":"medium","question":"Q1 (iv) If $\\frac{20}{x + y} + \\frac{3}{x - y} = 7$ and $\\frac{8}{x - y} - \\frac{15}{x + y} = 5$ then $(x, y)$ is ______.","options":["(-3, 5)","(5, -3)","(2, 3)","(3, 2)"],"answer":"(3, 2)","hint":"Let $u = \\frac{1}{x + y}$ and $v = \\frac{1}{x - y}$.","explanation":"Let $u = \\frac{1}{x + y}$ and $v = \\frac{1}{x - y}$. Then $20u + 3v = 7$ and $-15u + 8v = 5$. Multiplying by $3$ and $4$ gives $60u + 9v = 21$ and $-60u + 32v = 20$. Adding gives $41v = 41 \\Rightarrow v = 1$, so $u = \\frac{1}{5}$. Thus $x + y = 5$ and $x - y = 1 \\Rightarrow x = 3, y = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":56,"paper":4,"section":"A","source":"custom","topic":"Elimination Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q8","page":123,"difficulty":"easy","question":"Q1 (v) $x = a, y = b$ is the solution of the pair of equations $3x + y = 10$ and $x - y = 2$, then $(a, b)$ is equal to ______.","options":["(3, 1)","(1, 3)","(2, 5)","(5, 2)"],"answer":"(3, 1)","hint":"Add $3x + y = 10$ and $x - y = 2$ to eliminate $y$.","explanation":"Adding $3x + y = 10$ and $x - y = 2$ gives $4x = 12 \\Rightarrow x = 3$, and $y = 3 - 2 = 1$. Hence $(a, b) = (3, 1)$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":57,"paper":4,"section":"A","source":"custom","topic":"Substitution Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F Valid Stmt Q4","page":123,"difficulty":"easy","question":"Q1 (vi) In the following question, two statements (i) and (ii) are given. Choose the valid statement.\n(i) $x = 3, y = 1$ is a solution of $9x - 7y = 20$.\n(ii) $x = 4, y = -1$ is a solution of $x - y = 5$.","options":["Only (i)","Only (ii)","Both (i) and (ii)","Neither (i) nor (ii)"],"answer":"Both (i) and (ii)","hint":"Substitute $(3, 1)$ into $9x - 7y = 20$ and $(4, -1)$ into $x - y = 5$.","explanation":"For (i): $9(3) - 7(1) = 27 - 7 = 20$ (true). For (ii): $4 - (-1) = 4 + 1 = 5$ (true). Therefore, Both (i) and (ii) are valid.","hasFigure":false,"subQuestions":[],"passage":""},{"id":58,"paper":4,"section":"A","source":"web","topic":"Cross-Multiplication Method","type":"ar","marks":1,"year":"","ref":"BNS AR Q21","page":61,"difficulty":"medium","question":"Q1 (vii) Assertion (A): $x - 3y = 7$ and $5x - 15y = 10$ have no solution.\nReason (R): Parallel lines have no solution.","options":["Both A and R are true, and R is the correct reason for A.","Both A and R are true, but R is the incorrect reason for A.","A is true, but R is false.","A is false, but R is true."],"answer":"Both A and R are true, and R is the correct reason for A.","hint":"Check $\\frac{a_1}{a_2}, \\frac{b_1}{b_2}, \\frac{c_1}{c_2}$ for the two equations.","explanation":"Here $\\frac{a_1}{a_2} = \\frac{1}{5}$, $\\frac{b_1}{b_2} = \\frac{-3}{-15} = \\frac{1}{5}$, and $\\frac{c_1}{c_2} = \\frac{7}{10}$. Since $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$, the two lines are parallel and have no solution. Thus both A and R are true, and R is the correct reason for A.","hasFigure":false,"subQuestions":[],"passage":""},{"id":59,"paper":4,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q9","page":79,"difficulty":"medium","question":"Q2 (i) Solve the following pair of linear (simultaneous) equation using method of elimination by substitution:\n$2(x - 3) + 3(y - 5) = 0$\n$5(x - 1) + 4(y - 4) = 0$","options":null,"answer":"$x = -3, y = 9$","hint":"Expand and simplify both equations first.","explanation":"Simplifying both equations:\n$2x - 6 + 3y - 15 = 0 \\Rightarrow 2x + 3y = 21$ ...(i)\n$5x - 5 + 4y - 16 = 0 \\Rightarrow 5x + 4y = 21$ ...(ii)\nFrom (i): $x = \\frac{21 - 3y}{2}$.\nSubstituting into (ii): $5\\left(\\frac{21 - 3y}{2}\\right) + 4y = 21 \\Rightarrow 105 - 15y + 8y = 42 \\Rightarrow 7y = 63 \\Rightarrow y = 9$.\nThen $x = \\frac{21 - 3(9)}{2} = \\frac{-6}{2} = -3$.\nTherefore, $x = -3$ and $y = 9$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":60,"paper":4,"section":"A","source":"textbook","topic":"Equations Reducible to Linear Form","type":"long","marks":4,"year":"","ref":"Selina Ex 6(D) Q4","page":87,"difficulty":"hard","question":"Q2 (ii) Solve:\n$4x + \\frac{6}{y} = 15$ and $3x - \\frac{4}{y} = 7$. Hence, find $a$ if $y = ax - 2$.","options":null,"answer":"$x = 3, y = 2, a = \\frac{4}{3}$","hint":"Let $v = \\frac{1}{y}$, eliminate $v$ to find $x$ and $y$, then substitute into $y = ax - 2$.","explanation":"Let $v = \\frac{1}{y}$. The equations become:\n$4x + 6v = 15$ ...(i)\n$3x - 4v = 7$ ...(ii)\nMultiplying (i) by $2$ and (ii) by $3$:\n$8x + 12v = 30$\n$9x - 12v = 21$\nAdding: $17x = 51 \\Rightarrow x = 3$.\nSubstituting $x = 3$ into (i): $12 + 6v = 15 \\Rightarrow 6v = 3 \\Rightarrow v = \\frac{1}{2} \\Rightarrow y = 2$.\nNow substituting $x = 3, y = 2$ into $y = ax - 2$:\n$2 = 3a - 2 \\Rightarrow 3a = 4 \\Rightarrow a = \\frac{4}{3}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":61,"paper":4,"section":"A","source":"textbook","topic":"Elimination Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(B) Q12","page":81,"difficulty":"medium","question":"Q3 (i) If $10y = 7x - 4$ and $12x + 18y = 1$; find the values of $4x + 6y$ and $8y - x$.","options":null,"answer":"$4x + 6y = \\frac{1}{3}$ and $8y - x = -\\frac{5}{3}$","hint":"Notice $4x + 6y = \\frac{1}{3}(12x + 18y)$ directly! Then solve for $x$ and $y$ to find $8y - x$.","explanation":"From $12x + 18y = 1$, dividing by $3$ gives $4x + 6y = \\frac{1}{3}$.\nNow rewrite $10y = 7x - 4$ as $7x - 10y = 4$ ...(i) and $4x + 6y = \\frac{1}{3}$ ...(ii).\nMultiplying (i) by $3$ and (ii) by $5$:\n$21x - 30y = 12$\n$20x + 30y = \\frac{5}{3}$\nAdding: $41x = \\frac{41}{3} \\Rightarrow x = \\frac{1}{3}$.\nSubstituting $x = \\frac{1}{3}$ into (i): $\\frac{7}{3} - 10y = 4 \\Rightarrow -10y = \\frac{5}{3} \\Rightarrow y = -\\frac{1}{6}$.\nTherefore, $8y - x = 8\\left(-\\frac{1}{6}\\right) - \\frac{1}{3} = -\\frac{4}{3} - \\frac{1}{3} = -\\frac{5}{3}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":62,"paper":4,"section":"A","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q7","page":85,"difficulty":"medium","question":"Q3 (ii) Solve, using cross-multiplication:\n$4x - 3y = 0$\n$2x + 3y = 18$","options":null,"answer":"$x = 3, y = 4$","hint":"Write as $4x - 3y + 0 = 0$ and $2x + 3y - 18 = 0$.","explanation":"Standard form: $4x - 3y + 0 = 0$ and $2x + 3y - 18 = 0$.\nBy cross-multiplication:\n$\\frac{x}{(-3)(-18) - 3(0)} = \\frac{y}{0(2) - (-18)(4)} = \\frac{1}{4(3) - 2(-3)}$\n$\\frac{x}{54} = \\frac{y}{72} = \\frac{1}{18}$\n$\\therefore x = \\frac{54}{18} = 3$ and $y = \\frac{72}{18} = 4$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":63,"paper":4,"section":"B","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q8","page":85,"difficulty":"medium","question":"Q4 (i) Solve, using cross-multiplication:\n$8x + 5y = 9$\n$3x + 2y = 4$","options":null,"answer":"$x = -2, y = 5$","hint":"Rewrite as $8x + 5y - 9 = 0$ and $3x + 2y - 4 = 0$.","explanation":"Standard form: $8x + 5y - 9 = 0$ and $3x + 2y - 4 = 0$.\nBy cross-multiplication:\n$\\frac{x}{5(-4) - 2(-9)} = \\frac{y}{(-9)(3) - (-4)(8)} = \\frac{1}{8(2) - 3(5)}$\n$\\frac{x}{-20 + 18} = \\frac{y}{-27 + 32} = \\frac{1}{16 - 15}$\n$\\frac{x}{-2} = \\frac{y}{5} = \\frac{1}{1}$\n$\\therefore x = -2$ and $y = 5$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":64,"paper":4,"section":"B","source":"textbook","topic":"Equations Reducible to Linear Form","type":"short","marks":3,"year":"","ref":"Selina Ex 6(D) Q6.1","page":88,"difficulty":"hard","question":"Q4 (ii) Solve:\n$\\frac{20}{x + y} + \\frac{3}{x - y} = 7$\n$\\frac{8}{x - y} - \\frac{15}{x + y} = 5$","options":null,"answer":"$x = 3, y = 2$","hint":"Let $u = \\frac{1}{x + y}$ and $v = \\frac{1}{x - y}$, solve for $u, v$, then solve for $x, y$.","explanation":"Let $u = \\frac{1}{x + y}$ and $v = \\frac{1}{x - y}$. Then:\n$20u + 3v = 7$ ...(i)\n$-15u + 8v = 5$ ...(ii)\nMultiplying (i) by $3$ and (ii) by $4$:\n$60u + 9v = 21$\n$-60u + 32v = 20$\nAdding: $41v = 41 \\Rightarrow v = 1 \\Rightarrow x - y = 1$ ...(iii)\nSubstituting $v = 1$ into (i): $20u + 3 = 7 \\Rightarrow u = \\frac{1}{5} \\Rightarrow x + y = 5$ ...(iv)\nAdding (iii) and (iv): $2x = 6 \\Rightarrow x = 3$, and $y = 5 - 3 = 2$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":65,"paper":4,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(E) Q10","page":90,"difficulty":"medium","question":"Q4 (iii) If the numerator of a fraction is multiplied by 2 and its denominator is increased by 1, it becomes 1. However, if the numerator is increased by 4 and denominator is multiplied by 2, the fraction becomes $\\frac{1}{2}$. Find the fraction.","options":null,"answer":"$\\frac{5}{9}$","hint":"Let the fraction be $\\frac{x}{y}$. Set $\\frac{2x}{y + 1} = 1$ and $\\frac{x + 4}{2y} = \\frac{1}{2}$.","explanation":"Let the fraction be $\\frac{x}{y}$.\nCondition 1: $\\frac{2x}{y + 1} = 1 \\Rightarrow 2x = y + 1 \\Rightarrow 2x - y = 1$ ...(i)\nCondition 2: $\\frac{x + 4}{2y} = \\frac{1}{2} \\Rightarrow 2(x + 4) = 2y \\Rightarrow x + 4 = y \\Rightarrow y - x = 4$ ...(ii)\nAdding (i) and (ii): $x = 5$.\nFrom (ii): $y = 5 + 4 = 9$.\nTherefore, the fraction is $\\frac{5}{9}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":66,"paper":4,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(E) Q14","page":90,"difficulty":"easy","question":"Q5 (i) The ten’s digit of a two digit number is three times the unit digit. The sum of the number and the unit digit is 32. Find the number.","options":null,"answer":"$31$","hint":"Let tens digit be $x$ and unit digit be $y$. Use $x = 3y$ and $(10x + y) + y = 32$.","explanation":"Let the tens digit be $x$ and the units digit be $y$. The number is $10x + y$.\nGiven: $x = 3y$ ...(i)\nand $(10x + y) + y = 32 \\Rightarrow 10x + 2y = 32$ ...(ii)\nSubstituting $x = 3y$ into (ii): $30y + 2y = 32 \\Rightarrow 32y = 32 \\Rightarrow y = 1$.\nThen $x = 3(1) = 3$.\nTherefore, the number is $31$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":67,"paper":4,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(F) Q7","page":92,"difficulty":"medium","question":"Q5 (ii) A and B both have some pencils. If A gives 10 pencils to B, then B will have twice as many as A. And if B gives 10 pencils to A, then they will have the same number of pencils. How many pencils does each have?","options":null,"answer":"A has $50$ pencils and B has $70$ pencils","hint":"Set $y + 10 = 2(x - 10)$ and $x + 10 = y - 10$.","explanation":"Let A have $x$ pencils and B have $y$ pencils.\nCondition 1: $y + 10 = 2(x - 10) \\Rightarrow 2x - y = 30$ ...(i)\nCondition 2: $x + 10 = y - 10 \\Rightarrow y - x = 20$ ...(ii)\nAdding (i) and (ii): $x = 50$.\nFrom (ii): $y = 50 + 20 = 70$.\nTherefore, A has $50$ pencils and B has $70$ pencils.","hasFigure":false,"subQuestions":[],"passage":""},{"id":68,"paper":4,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(G) Q7","page":94,"difficulty":"medium","question":"Q5 (iii) The class XI students of school wanted to give a farewell party to the outgoing students of class XII. They decided to purchase two kinds of sweets, one costing Rs. 250 per kg and other costing Rs. 350 per kg. They estimated that 40 kg of sweets were needed. If the total budget for the sweets was Rs. 11,800; find how much sweets of each kind were bought?","options":null,"answer":"$22$ kg of Rs. $250$/kg sweets and $18$ kg of Rs. $350$/kg sweets","hint":"Let quantities be $x$ kg and $y$ kg. Solve $x + y = 40$ and $250x + 350y = 11800$.","explanation":"Let the quantities of the two kinds of sweets be $x$ kg and $y$ kg.\nGiven: $x + y = 40$ ...(i)\nand $250x + 350y = 11800 \\Rightarrow 5x + 7y = 236$ ...(ii)\nMultiplying (i) by $5$: $5x + 5y = 200$ ...(iii)\nSubtracting (iii) from (ii): $2y = 36 \\Rightarrow y = 18$.\nFrom (i): $x = 40 - 18 = 22$.\nTherefore, $22$ kg of Rs. $250$/kg sweets and $18$ kg of Rs. $350$/kg sweets were bought.","hasFigure":false,"subQuestions":[],"passage":""},{"id":69,"paper":5,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q13","page":61,"difficulty":"easy","question":"Q1 (i) The sum of 2 numbers is 18, and their difference is 8. Therefore, the product of numbers is ______.","options":["80","77","65","72"],"answer":"65","hint":"Find $x$ and $y$ from $x + y = 18$ and $x - y = 8$, then multiply them.","explanation":"Adding $x + y = 18$ and $x - y = 8$ gives $2x = 26 \\Rightarrow x = 13$, and $y = 18 - 13 = 5$. Their product is $13 \\times 5 = 65$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":70,"paper":5,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q14","page":61,"difficulty":"easy","question":"Q1 (ii) The sum of 2 numbers is 9. The difference of their squares is also 9. The two numbers are ______.","options":["6, 3","7, 2","5, 4","8, 1"],"answer":"5, 4","hint":"Use $x^2 - y^2 = (x + y)(x - y)$.","explanation":"Given $x + y = 9$ and $x^2 - y^2 = (x + y)(x - y) = 9$, we get $9(x - y) = 9 \\Rightarrow x - y = 1$. Adding $x + y = 9$ and $x - y = 1$ gives $2x = 10 \\Rightarrow x = 5, y = 4$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":71,"paper":5,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q16","page":61,"difficulty":"medium","question":"Q1 (iii) If glass full of water weighs 600 g and half a glass of water weighs 350 g, what is the weight of the empty glass?","options":["100 g","150 g","200 g","300 g"],"answer":"100 g","hint":"Let glass weight be $x$ and full water weight be $y$. Set $x + y = 600$ and $x + \\frac{y}{2} = 350$.","explanation":"Subtracting $x + \\frac{y}{2} = 350$ from $x + y = 600$ gives $\\frac{y}{2} = 250 \\Rightarrow y = 500$ g. Therefore, the weight of the empty glass is $x = 600 - 500 = 100$ g.","hasFigure":false,"subQuestions":[],"passage":""},{"id":72,"paper":5,"section":"A","source":"web","topic":"Word Problems","type":"mcq","marks":1,"year":"","ref":"BNS MCQ Q17","page":61,"difficulty":"easy","question":"Q1 (iv) If 2 tables and 4 chairs cost ₹2,800, then the cost of 5 tables and 10 chairs will be ______.","options":["₹8,400","₹7,000","₹7,500","₹11,200"],"answer":"₹7,000","hint":"Divide $2t + 4c = 2800$ by $2$, then multiply by $5$.","explanation":"Given $2t + 4c = 2800$. Dividing by $2$ gives $t + 2c = 1400$. Multiplying by $5$ gives $5t + 10c = 5 \\times 1400 = \\text{₹}7,000$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":73,"paper":5,"section":"A","source":"custom","topic":"Equations Reducible to Linear Form","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q9","page":123,"difficulty":"medium","question":"Q1 (v) If $2x - \\frac{3}{y} = 9$ and $3x + \\frac{7}{y} = 2$ then the value of $x$ is ______.","options":["-3","3","2","-2"],"answer":"3","hint":"Eliminate $\\frac{1}{y}$ by multiplying the first equation by $7$ and the second by $3$.","explanation":"Multiplying $2x - \\frac{3}{y} = 9$ by $7$ and $3x + \\frac{7}{y} = 2$ by $3$ gives $14x - \\frac{21}{y} = 63$ and $9x + \\frac{21}{y} = 6$. Adding gives $23x = 69 \\Rightarrow x = 3$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":74,"paper":5,"section":"A","source":"custom","topic":"Cross-Multiplication Method","type":"mcq","marks":1,"year":"","ref":"Nootan Ex 5F MCQ Q10","page":123,"difficulty":"hard","question":"Q1 (vi) $(a - b)x + (a + b)y = a^2 - 2ab - b^2$, $(a + b)(x + y) = a^2 + b^2$ gives the following solution:","options":["$x = a + b, y = \\frac{-2ab}{a + b}$","$x = \\frac{-2ab}{a + b}, y = a + b$","$x = a + b, y = \\frac{2ab}{a + b}$","$x = \\frac{2ab}{a + b}, y = a + b$"],"answer":"$x = a + b, y = \\frac{-2ab}{a + b}$","hint":"Subtract $(a + b)x + (a + b)y = a^2 + b^2$ from the first equation to eliminate $y$.","explanation":"Subtracting $(a + b)x + (a + b)y = a^2 + b^2$ from $(a - b)x + (a + b)y = a^2 - 2ab - b^2$ gives $-2bx = -2ab - 2b^2 \\Rightarrow x = a + b$. Substituting into $(a + b)(x + y) = a^2 + b^2$ gives $(a + b)^2 + (a + b)y = a^2 + b^2 \\Rightarrow (a + b)y = -2ab \\Rightarrow y = \\frac{-2ab}{a + b}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":75,"paper":5,"section":"A","source":"web","topic":"Equations Reducible to Linear Form","type":"ar","marks":1,"year":"","ref":"BNS AR Q22","page":61,"difficulty":"medium","question":"Q1 (vii) Assertion (A): $\\frac{8}{x} + 5y = 11$, and $\\frac{4}{x} + 3y = 5$ have solution $(\\frac{1}{2}, -1)$.\nReason (R): $(\\frac{1}{2}, -1)$ satisfies both the equations.","options":["Both A and R are true, and R is the correct reason for A.","Both A and R are true, but R is the incorrect reason for A.","A is true, but R is false.","A is false, but R is true."],"answer":"Both A and R are true, and R is the correct reason for A.","hint":"Substitute $x = \\frac{1}{2}, y = -1$ into both equations.","explanation":"Substituting $x = \\frac{1}{2}, y = -1$: $\\frac{8}{1/2} + 5(-1) = 16 - 5 = 11$ and $\\frac{4}{1/2} + 3(-1) = 8 - 3 = 5$. Since $(\\frac{1}{2}, -1)$ satisfies both equations, it is the solution. Both A and R are true, and R is the correct reason for A.","hasFigure":false,"subQuestions":[],"passage":""},{"id":76,"paper":5,"section":"A","source":"textbook","topic":"Substitution Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(A) Q11","page":79,"difficulty":"easy","question":"Q2 (i) Solve the following pair of linear (simultaneous) equation using method of elimination by substitution:\n$3x + 2y = 11$\n$2x - 3y + 10 = 0$","options":null,"answer":"$x = 1, y = 4$","hint":"Express $y = \\frac{11 - 3x}{2}$ from the first equation and substitute into the second.","explanation":"From $3x + 2y = 11$, $y = \\frac{11 - 3x}{2}$.\nSubstituting into $2x - 3y + 10 = 0$:\n$2x - 3\\left(\\frac{11 - 3x}{2}\\right) + 10 = 0$\n$4x - 33 + 9x + 20 = 0 \\Rightarrow 13x = 13 \\Rightarrow x = 1$.\nThen $y = \\frac{11 - 3(1)}{2} = \\frac{8}{2} = 4$.\nTherefore, $x = 1$ and $y = 4$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":77,"paper":5,"section":"A","source":"textbook","topic":"Equations Reducible to Linear Form","type":"long","marks":4,"year":"","ref":"Selina Ex 6(D) Q8","page":88,"difficulty":"hard","question":"Q2 (ii) Solve:\n$\\frac{a}{x} - \\frac{b}{y} = 0$\n$\\frac{ab^2}{x} + \\frac{a^2b}{y} = a^2 + b^2$","options":null,"answer":"$x = a, y = b$","hint":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$, then express $v = \\frac{a}{b}u$ from the first equation.","explanation":"Let $u = \\frac{1}{x}$ and $v = \\frac{1}{y}$. The equations become:\n$au - bv = 0 \\Rightarrow v = \\frac{a}{b}u$ ...(i)\n$ab^2 u + a^2 b v = a^2 + b^2$ ...(ii)\nSubstituting (i) into (ii):\n$ab^2 u + a^2 b\\left(\\frac{a}{b}u\\right) = a^2 + b^2$\n$ab^2 u + a^3 u = a^2 + b^2 \\Rightarrow au(b^2 + a^2) = a^2 + b^2 \\Rightarrow u = \\frac{1}{a}$.\nThen $v = \\frac{a}{b} \\cdot \\frac{1}{a} = \\frac{1}{b}$.\nHence, $x = a$ and $y = b$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":78,"paper":5,"section":"A","source":"textbook","topic":"Elimination Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(B) Q15","page":81,"difficulty":"medium","question":"Q3 (i) Solve:\n$10\\%$ of $x + 20\\%$ of $y = 24$\n$3x - y = 20$","options":null,"answer":"$x = 40, y = 100$","hint":"Convert percentages: $\\frac{10}{100}x + \\frac{20}{100}y = 24 \\Rightarrow x + 2y = 240$.","explanation":"The first equation simplifies to $\\frac{x}{10} + \\frac{y}{5} = 24 \\Rightarrow x + 2y = 240$ ...(i)\nThe second equation is $3x - y = 20$ ...(ii)\nMultiplying (ii) by $2$: $6x - 2y = 40$ ...(iii)\nAdding (i) and (iii): $7x = 280 \\Rightarrow x = 40$.\nSubstituting $x = 40$ into (ii): $120 - y = 20 \\Rightarrow y = 100$.\nTherefore, $x = 40$ and $y = 100$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":79,"paper":5,"section":"A","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q9","page":85,"difficulty":"medium","question":"Q3 (ii) Solve, using cross-multiplication:\n$4x - 3y - 11 = 0$\n$6x + 7y - 5 = 0$","options":null,"answer":"$x = 2, y = -1$","hint":"Both equations are already in $ax + by + c = 0$ standard form.","explanation":"By cross-multiplication:\n$\\frac{x}{(-3)(-5) - 7(-11)} = \\frac{y}{(-11)(6) - (-5)(4)} = \\frac{1}{4(7) - 6(-3)}$\n$\\frac{x}{15 + 77} = \\frac{y}{-66 + 20} = \\frac{1}{28 + 18}$\n$\\frac{x}{92} = \\frac{y}{-46} = \\frac{1}{46}$\n$\\therefore x = \\frac{92}{46} = 2$ and $y = \\frac{-46}{46} = -1$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":80,"paper":5,"section":"B","source":"textbook","topic":"Cross-Multiplication Method","type":"short","marks":3,"year":"","ref":"Selina Ex 6(C) Q10","page":85,"difficulty":"medium","question":"Q4 (i) Solve, using cross-multiplication:\n$4x + 6y = 15$\n$3x - 4y = 7$","options":null,"answer":"$x = 3, y = \\frac{1}{2}$","hint":"Rewrite as $4x + 6y - 15 = 0$ and $3x - 4y - 7 = 0$.","explanation":"Standard form: $4x + 6y - 15 = 0$ and $3x - 4y - 7 = 0$.\nBy cross-multiplication:\n$\\frac{x}{6(-7) - (-4)(-15)} = \\frac{y}{(-15)(3) - (-7)(4)} = \\frac{1}{4(-4) - 3(6)}$\n$\\frac{x}{-42 - 60} = \\frac{y}{-45 + 28} = \\frac{1}{-16 - 18}$\n$\\frac{x}{-102} = \\frac{y}{-17} = \\frac{1}{-34}$\n$\\therefore x = \\frac{-102}{-34} = 3$ and $y = \\frac{-17}{-34} = \\frac{1}{2}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":81,"paper":5,"section":"B","source":"textbook","topic":"Equations Reducible to Linear Form","type":"short","marks":3,"year":"","ref":"Selina Ex 6(D) Q9","page":88,"difficulty":"hard","question":"Q4 (ii) Solve:\n$\\frac{2xy}{x + y} = \\frac{3}{2}$\n$\\frac{xy}{2x - y} = -\\frac{3}{10}$\n$x + y \\neq 0$ and $2x - y \\neq 0$","options":null,"answer":"$x = \\frac{1}{2}, y = -\\frac{3}{2}$","hint":"Take the reciprocal of both equations and split the fractions into $\\frac{1}{x}$ and $\\frac{1}{y}$.","explanation":"Taking reciprocals of both equations:\n$\\frac{x + y}{2xy} = \\frac{2}{3} \\Rightarrow \\frac{1}{y} + \\frac{1}{x} = \\frac{4}{3}$ ...(i)\n$\\frac{2x - y}{xy} = -\\frac{10}{3} \\Rightarrow \\frac{2}{y} - \\frac{1}{x} = -\\frac{10}{3}$ ...(ii)\nAdding (i) and (ii): $\\frac{3}{y} = \\frac{4 - 10}{3} = -2 \\Rightarrow y = -\\frac{3}{2}$.\nSubstituting $\\frac{1}{y} = -\\frac{2}{3}$ into (i): $-\\frac{2}{3} + \\frac{1}{x} = \\frac{4}{3} \\Rightarrow \\frac{1}{x} = 2 \\Rightarrow x = \\frac{1}{2}$.\nTherefore, $x = \\frac{1}{2}$ and $y = -\\frac{3}{2}$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":82,"paper":5,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(E) Q12","page":90,"difficulty":"medium","question":"Q4 (iii) The sum of the digits of a two digit number is 5. If the digits are reversed, the number is reduced by 27. Find the number.","options":null,"answer":"$41$","hint":"Let the number be $10x + y$. Use $x + y = 5$ and $(10x + y) - (10y + x) = 27$.","explanation":"Let the tens digit be $x$ and the units digit be $y$. The number is $10x + y$.\nGiven: $x + y = 5$ ...(i)\nWhen reversed, the number becomes $10y + x$, so:\n$(10x + y) - (10y + x) = 27 \\Rightarrow 9x - 9y = 27 \\Rightarrow x - y = 3$ ...(ii)\nAdding (i) and (ii): $2x = 8 \\Rightarrow x = 4$.\nFrom (i): $y = 5 - 4 = 1$.\nTherefore, the number is $41$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":83,"paper":5,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(E) Q16","page":90,"difficulty":"medium","question":"Q5 (i) Four times a certain two digit number is seven times the number obtained on interchanging its digits. If the difference between the digits is 4; find the number.","options":null,"answer":"$84$","hint":"Set $4(10x + y) = 7(10y + x)$ and $x - y = 4$.","explanation":"Let the tens digit be $x$ and the units digit be $y$.\nGiven: $4(10x + y) = 7(10y + x) \\Rightarrow 40x + 4y = 70y + 7x \\Rightarrow 33x = 66y \\Rightarrow x = 2y$ ...(i)\nSince $x = 2y > y$, the difference between the digits is $x - y = 4$ ...(ii)\nSubstituting $x = 2y$ into (ii): $2y - y = 4 \\Rightarrow y = 4$, so $x = 8$.\nTherefore, the number is $84$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":84,"paper":5,"section":"B","source":"textbook","topic":"Word Problems","type":"short","marks":3,"year":"","ref":"Selina Ex 6(F) Q9","page":92,"difficulty":"hard","question":"Q5 (ii) Two articles A and B are sold for Rs. 1,167 making 5% profit on A and 7% profit on B. If the two articles are sold for Rs. 1,165, a profit of 7% is made on A and a profit of 5% is made on B. Find the cost prices of each article.","options":null,"answer":"CP of A $= \\text{Rs. } 500$, CP of B $= \\text{Rs. } 600$","hint":"Let cost prices be $x$ and $y$. Use $1.05x + 1.07y = 1167$ and $1.07x + 1.05y = 1165$.","explanation":"Let the cost prices of A and B be Rs. $x$ and Rs. $y$ respectively.\nCase 1: $\\frac{105}{100}x + \\frac{107}{100}y = 1167 \\Rightarrow 105x + 107y = 116700$ ...(i)\nCase 2: $\\frac{107}{100}x + \\frac{105}{100}y = 1165 \\Rightarrow 107x + 105y = 116500$ ...(ii)\nAdding (i) and (ii): $212(x + y) = 233200 \\Rightarrow x + y = 1100$ ...(iii)\nSubtracting (i) from (ii): $2(x - y) = -200 \\Rightarrow x - y = -100$ ...(iv)\nAdding (iii) and (iv): $2x = 1000 \\Rightarrow x = 500$, and $y = 1100 - 500 = 600$.\nTherefore, CP of A $= \\text{Rs. } 500$ and CP of B $= \\text{Rs. } 600$.","hasFigure":false,"subQuestions":[],"passage":""},{"id":85,"paper":5,"section":"B","source":"textbook","topic":"Word Problems","type":"long","marks":4,"year":"","ref":"Selina Ex 6(G) Q10","page":94,"difficulty":"medium","question":"Q5 (iii) The taxi charges in a city consist of a fixed charge together with the charge for the distance covered. For a distance of 10 km, the charge paid is Rs. 315 and for a journey of 15 km, the charge paid is Rs. 465. What are the fixed charges and the charge per kilometer? How much does a person have to pay for travelling a distance of 32 km?","options":null,"answer":"Fixed charge $= \\text{Rs. } 15$, Charge per km $= \\text{Rs. } 30$, Charge for 32 km $= \\text{Rs. } 975$","hint":"Let fixed charge be Rs. $x$ and rate per km be Rs. $y$. Solve $x + 10y = 315$ and $x + 15y = 465$.","explanation":"Let the fixed charge be Rs. $x$ and the charge per km be Rs. $y$.\nGiven: $x + 10y = 315$ ...(i)\nand $x + 15y = 465$ ...(ii)\nSubtracting (i) from (ii): $5y = 150 \\Rightarrow y = 30$.\nSubstituting $y = 30$ into (i): $x + 300 = 315 \\Rightarrow x = 15$.\nFor travelling $32$ km, total charge $= x + 32y = 15 + 32(30) = 15 + 960 = \\text{Rs. } 975$.","hasFigure":false,"subQuestions":[],"passage":""}]</script><!-- QDATA-END -->
+    <!-- FIGDATA-BEGIN --><script type="application/json" id="figureImagesJSON">{}</script><!-- FIGDATA-END -->
+
+    <!-- ===== ENGINE & LOGIC ===== -->
+    <script>
+        // Storage helper
+        var storage = {
+            getItem: function(k) { try { return localStorage.getItem(k); } catch(e) { return null; } },
+            setItem: function(k, v) { try { localStorage.setItem(k, v); } catch(e) {} },
+            removeItem: function(k) { try { localStorage.removeItem(k); } catch(e) {} }
+        };
+
+        // State variables
+        var state = {
+            bookmarks: {},
+            done: {},
+            revisit: {},
+            attempted: {},
+            checked: {},
+            correct: {},
+            uploadedFigures: {},
+            figPanelOpen: {}
+        };
+
+        var currentFilters = {
+            paper: 'all',
+            source: 'all',
+            section: 'all',
+            topic: 'all',
+            diff: 'all',
+            search: ''
+        };
+
+        var questionsData = [];
+        var FIGURE_IMAGES = {};
+
+        // Data Banner
+        function showDataBanner(msg, detail) {
+            var b = document.getElementById('dataBanner');
+            if (!b) return;
+            b.innerHTML = '⚠️ ' + msg + (detail ? '<div class="banner-detail">' + detail + '</div>' : '');
+            b.style.display = 'block';
+        }
+
+        // V9 Loader
+        function readJSONBlock(id, fallback) {
+            var el = document.getElementById(id);
+            if (!el) { showDataBanner('Data block "' + id + '" not found.', ''); return fallback; }
+            var raw = (el.textContent || '').replace(/<!--[\s\S]*?-->/g, '').trim();
+            if (!raw) return fallback;
+            try { return JSON.parse(raw); }
+            catch (e) {
+                showDataBanner(id + ' failed to load — the rest of the tool still works.', 'JSON error: ' + e.message);
+                return fallback;
+            }
+        }
+
+        function loadQuestionsData() {
+            var parsed = readJSONBlock('questionsDataJSON', []);
+            FIGURE_IMAGES = readJSONBlock('figureImagesJSON', {});
+            var clean = parsed.map(function(q) {
+                return Object.assign({ section: '', source: 'textbook' }, q, {
+                    paper: parseInt(q.paper, 10) || 1,
+                    hasFigure: !!q.hasFigure,
+                    figureMeta: q.figureMeta || null,
+                    svgFigure: q.svgFigure || ''
+                });
+            });
+            if (EXPECTED_QUESTION_COUNT > 0 && clean.length < EXPECTED_QUESTION_COUNT) {
+                showDataBanner('Only ' + clean.length + ' of ' + EXPECTED_QUESTION_COUNT + ' questions loaded.',
+                    'The data block is missing ' + (EXPECTED_QUESTION_COUNT - clean.length) + ' question(s). Every other feature still works.');
+            }
+            return clean;
+        }
+
+        // Figure Retrieval logic: User upload -> FIGURE_IMAGES -> null
+        function getFigureSrc(id) {
+            var userFig = state.uploadedFigures[id];
+            if (userFig) return userFig;
+            if (FIGURE_IMAGES[String(id)]) return FIGURE_IMAGES[String(id)];
+            return null;
+        }
+        function isOriginalFigure(id) {
+            return !state.uploadedFigures[id] && !!FIGURE_IMAGES[String(id)];
+        }
+        function resetFigureToOriginal(id) {
+            delete state.uploadedFigures[id];
+            saveState();
+            renderQuestions();
+        }
+
+        // SVG Remove / Restore State (V9 §3.6)
+        var SVG_KEY = DOC_ID + '_svgRemoved';
+        var SVG_HIDE_KEY = DOC_ID + '_svgHideAll';
+        function svgState() { try { return JSON.parse(storage.getItem(SVG_KEY) || '{}'); } catch (e) { return {}; } }
+        function saveSvgState(s) { storage.setItem(SVG_KEY, JSON.stringify(s)); }
+        function isSvgOff(id) { return !!svgState()[id]; }
+
+        function svgBlockHtml(q) {
+            if (!q.svgFigure || q.svgRemoved) return '';
+            var off = isSvgOff(q.id);
+            var lowConf = (q.svgConfidence === 'low') ? ' <span style="color:#b45309;">[⚠ low confidence]</span>' : '';
+            var noOrigWarn = !getFigureSrc(q.id) ? ' <span style="color:#b91c1c;">[⚠ No original image is attached for this question.]</span>' : '';
+            return '<div class="svg-wrap' + (off ? ' svg-off' : '') + '" id="svgwrap-' + q.id + '">' +
+                '<div class="svg-bar">' +
+                '<span class="svg-tag">🎨 AI-drawn figure — compare with the original' + lowConf + '</span>' +
+                '<button type="button" class="svg-btn svg-btn-remove" data-svg-action="remove" data-qid="' + q.id + '">🗑 Remove SVG</button>' +
+                '</div>' +
+                '<div class="svg-container">' + q.svgFigure + '</div>' +
+                '<div class="svg-restore">' +
+                '<span>SVG removed.' + noOrigWarn + '</span>' +
+                '<button type="button" class="svg-btn" data-svg-action="restore" data-qid="' + q.id + '">↩ Restore SVG</button>' +
+                '</div>' +
+                '</div>';
+        }
+
+        function updateSvgToolbar() {
+            var bar = document.getElementById('svgToolbar');
+            if (!bar) return;
+            var svgQs = questionsData.filter(function(q) { return !!q.svgFigure && !q.svgRemoved; });
+            if (svgQs.length === 0) { bar.style.display = 'none'; return; }
+            bar.style.display = 'flex';
+            var s = svgState();
+            var removedCount = svgQs.filter(function(q) { return !!s[q.id]; }).length;
+            var txt = document.getElementById('svgCounterText');
+            if (txt) txt.textContent = 'SVGs removed: ' + removedCount + ' of ' + svgQs.length;
+            var btnAll = document.getElementById('btnToggleAllSvg');
+            if (btnAll) btnAll.textContent = document.body.classList.contains('svg-hide-all') ? '🎨 Show all SVGs' : '🎨 Hide all SVGs';
+        }
+
+        function toggleHideAllSvgs() {
+            var next = !document.body.classList.contains('svg-hide-all');
+            document.body.classList.toggle('svg-hide-all', next);
+            storage.setItem(SVG_HIDE_KEY, next ? '1' : '0');
+            updateSvgToolbar();
+        }
+        function restoreAllSvgs() {
+            saveSvgState({});
+            document.body.classList.remove('svg-hide-all');
+            storage.setItem(SVG_HIDE_KEY, '0');
+            renderQuestions();
+        }
+        function copyRemovedSvgList() {
+            var s = svgState();
+            var ids = Object.keys(s).filter(function(k) { return s[k]; }).sort(function(a, b) { return Number(a) - Number(b); });
+            var msg = ids.length ? ('Remove SVG for ids: ' + ids.join(', ')) : 'No SVGs removed.';
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(msg).then(function() { alert(msg); }).catch(function() { prompt('Copy removed SVG list:', msg); });
+            } else {
+                prompt('Copy removed SVG list:', msg);
+            }
+        }
+
+        document.addEventListener('click', function(ev) {
+            var b = ev.target.closest && ev.target.closest('[data-svg-action]');
+            if (!b) return;
+            var id = b.getAttribute('data-qid');
+            var remove = b.getAttribute('data-svg-action') === 'remove';
+            var s = svgState();
+            if (remove) s[id] = 1; else delete s[id];
+            saveSvgState(s);
+            var w = document.getElementById('svgwrap-' + id);
+            if (w) w.classList.toggle('svg-off', remove);
+            if (remove && getFigureSrc(id)) {
+                toggleFigureSide(id, true);
+            }
+            updateSvgToolbar();
+        });
+
+        // Load & Save App State
+        function loadState() {
+            try {
+                var bm = storage.getItem(DOC_ID + '_bookmarks'); if (bm) state.bookmarks = JSON.parse(bm);
+                var dn = storage.getItem(DOC_ID + '_done'); if (dn) state.done = JSON.parse(dn);
+                var rv = storage.getItem(DOC_ID + '_revisit'); if (rv) state.revisit = JSON.parse(rv);
+                var att = storage.getItem(DOC_ID + '_attempted'); if (att) state.attempted = JSON.parse(att);
+                var chk = storage.getItem(DOC_ID + '_checked'); if (chk) state.checked = JSON.parse(chk);
+                var cor = storage.getItem(DOC_ID + '_correct'); if (cor) state.correct = JSON.parse(cor);
+                var up = storage.getItem(DOC_ID + '_uploadedFigures'); if (up) state.uploadedFigures = JSON.parse(up);
+                var fp = storage.getItem(DOC_ID + '_figPanelOpen'); if (fp) state.figPanelOpen = JSON.parse(fp);
+                if (storage.getItem(SVG_HIDE_KEY) === '1') document.body.classList.add('svg-hide-all');
+            } catch (e) {
+                console.warn('Could not load stored state:', e);
+            }
+        }
+
+        function saveState() {
+            try {
+                storage.setItem(DOC_ID + '_bookmarks', JSON.stringify(state.bookmarks));
+                storage.setItem(DOC_ID + '_done', JSON.stringify(state.done));
+                storage.setItem(DOC_ID + '_revisit', JSON.stringify(state.revisit));
+                storage.setItem(DOC_ID + '_attempted', JSON.stringify(state.attempted));
+                storage.setItem(DOC_ID + '_checked', JSON.stringify(state.checked));
+                storage.setItem(DOC_ID + '_correct', JSON.stringify(state.correct));
+                storage.setItem(DOC_ID + '_uploadedFigures', JSON.stringify(state.uploadedFigures));
+                storage.setItem(DOC_ID + '_figPanelOpen', JSON.stringify(state.figPanelOpen));
+            } catch (e) {
+                console.warn('Could not save state:', e);
+            }
+            updateStats();
+        }
+
+        function resetProgress() {
+            if (!confirm('Are you sure you want to reset your practice progress, attempts, and bookmarks?')) return;
+            state.attempted = {};
+            state.checked = {};
+            state.correct = {};
+            state.bookmarks = {};
+            state.done = {};
+            state.revisit = {};
+            saveState();
+            renderQuestions();
+        }
+
+        // Accordion toggles
+        function toggleTheory() {
+            var c = document.getElementById('theoryContent');
+            var icon = document.getElementById('theoryToggleIcon');
+            c.classList.toggle('open');
+            icon.classList.toggle('open');
+        }
+        function toggleTips() {
+            var c = document.getElementById('tipsContent');
+            var icon = document.getElementById('tipsToggleIcon');
+            c.classList.toggle('open');
+            icon.classList.toggle('open');
+        }
+
+        // Filter button click handlers
+        document.addEventListener('click', function(e) {
+            var btn = e.target.closest('.filter-btn, .source-btn');
+            if (!btn) return;
+            var filterType = btn.getAttribute('data-filter');
+            var val = btn.getAttribute('data-val');
+            if (!filterType || !val) return;
+
+            var parent = btn.parentElement;
+            parent.querySelectorAll('.filter-btn, .source-btn').forEach(function(b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+
+            if (filterType === 'paper') currentFilters.paper = val;
+            else if (filterType === 'source') currentFilters.source = val;
+            else if (filterType === 'section') currentFilters.section = val;
+            else if (filterType === 'topic') currentFilters.topic = val;
+            else if (filterType === 'diff') currentFilters.diff = val;
+
+            renderQuestions();
+        });
+
+        // Search handler
+        function handleSearch(val) {
+            currentFilters.search = val.toLowerCase().trim();
+            document.getElementById('searchClear').style.display = val ? 'block' : 'none';
+            renderQuestions();
+        }
+        function clearSearch() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('searchClear').style.display = 'none';
+            currentFilters.search = '';
+            renderQuestions();
+        }
+
+        function toggleAnswers(show) {
+            document.querySelectorAll('.solution-box').forEach(function(b) { b.style.display = show ? 'block' : 'none'; });
+        }
+        function toggleHints(show) {
+            document.querySelectorAll('.hint-box').forEach(function(b) { b.style.display = show ? 'block' : 'none'; });
+        }
+        function filterBookmarks(only) {
+            renderQuestions();
+        }
+        function toggleLiteMode(on) {
+            document.body.classList.toggle('lite-mode', on);
+        }
+
+        // Compute per-paper question number (Q1..Q18)
+        function getPaperQuestionNumber(q, allQuestions) {
+            if (q.qNum) return q.qNum;
+            var samePaper = allQuestions.filter(function(item) { return item.paper === q.paper; });
+            var idx = samePaper.findIndex(function(item) { return item.id === q.id; });
+            return idx >= 0 ? (idx + 1) : q.id;
+        }
+
+        // Render Question Cards
+        function renderQuestions() {
+            var grid = document.getElementById('questionGrid');
+            var noRes = document.getElementById('noResults');
+
+            var filtered = questionsData.filter(function(q) {
+                if (currentFilters.paper !== 'all' && String(q.paper) !== currentFilters.paper) return false;
+                if (currentFilters.source !== 'all' && q.source !== currentFilters.source) return false;
+                if (currentFilters.section !== 'all' && q.section !== currentFilters.section) return false;
+                if (currentFilters.topic !== 'all' && q.topic !== currentFilters.topic) return false;
+                if (currentFilters.diff !== 'all' && q.difficulty !== currentFilters.diff) return false;
+                if (currentFilters.search) {
+                    var s = currentFilters.search;
+                    var match = (q.question && q.question.toLowerCase().includes(s)) ||
+                                (q.ref && q.ref.toLowerCase().includes(s)) ||
+                                (q.topic && q.topic.toLowerCase().includes(s)) ||
+                                (q.explanation && q.explanation.toLowerCase().includes(s)) ||
+                                ('q' + q.id === s);
+                    if (!match) return false;
+                }
+                if (document.getElementById('bookmarksOnly').checked && !state.bookmarks[q.id]) return false;
+                return true;
+            });
+
+            updateFilterCounts();
+            updateSvgToolbar();
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                noRes.style.display = 'block';
+                updateStats();
+                return;
+            }
+            noRes.style.display = 'none';
+
+            var showAns = document.getElementById('showAnswers').checked;
+            var showHnt = document.getElementById('showHints').checked;
+
+            var html = '';
+            filtered.forEach(function(q) {
+                var isBm = !!state.bookmarks[q.id];
+                var isDone = !!state.done[q.id];
+                var isRev = !!state.revisit[q.id];
+                var isChk = !!state.checked[q.id];
+                var isCor = !!state.correct[q.id];
+                var userSel = state.attempted[q.id];
+                var paperQNo = getPaperQuestionNumber(q, questionsData);
+
+                // Options HTML (MCQ / AR)
+                var optHtml = '';
+                if (q.options && q.options.length > 0) {
+                    var ansLetter = extractAnswerLetter(q.answer, q.options);
+                    optHtml = '<div class="q-options">';
+                    q.options.forEach(function(opt, idx) {
+                        var letter = String.fromCharCode(65 + idx);
+                        var isSel = (userSel === letter);
+                        var cls = '';
+                        if (isChk) {
+                            if (isSel && isCor) cls = 'correct';
+                            else if (isSel && !isCor) cls = 'wrong';
+                            else if (letter === ansLetter) cls = 'correct';
+                        } else if (isSel) {
+                            cls = 'selected';
+                        }
+                        optHtml += '<label class="' + cls + '">' +
+                            '<input type="radio" name="opt_' + q.id + '" value="' + letter + '" ' + (isSel ? 'checked' : '') + ' onchange="selectOption(' + q.id + ', \'' + letter + '\')" />' +
+                            '<span>' + opt + '</span></label>';
+                    });
+                    optHtml += '</div>';
+                }
+
+                // Subquestions (Case-study / Multi-part)
+                var subHtml = '';
+                if (q.subQuestions && q.subQuestions.length > 0) {
+                    subHtml = '<div class="sub-questions">';
+                    q.subQuestions.forEach(function(sq) {
+                        var sqOpts = '';
+                        if (sq.options && sq.options.length > 0) {
+                            sqOpts = '<div style="margin-top:4px;font-size:0.84rem;color:#334155;">' + sq.options.join(' &nbsp;|&nbsp; ') + '</div>';
+                        }
+                        subHtml += '<div class="sub-q-card"><span class="sub-label">' + sq.label + '</span>' + sq.question +
+                            (sq.marks ? ' <strong style="font-size:0.75rem;color:#1e3a8a;">[' + sq.marks + (sq.marks === 1 ? ' Mark' : ' Marks') + ']</strong>' : '') +
+                            sqOpts +
+                            (sq.answer && showAns ? '<div style="margin-top:4px;font-size:0.82rem;color:#15803d;font-weight:600;">Ans: ' + sq.answer + '</div>' : '') +
+                            '</div>';
+                    });
+                    subHtml += '</div>';
+                }
+
+                // Figure panel (open by default when original exists and user hasn't toggled it)
+                var figSrc = getFigureSrc(q.id);
+                var isOrig = isOriginalFigure(q.id);
+                var figHtml = '';
+                if (q.hasFigure) {
+                    var isPanelOpen = (state.figPanelOpen[q.id] !== undefined) ? !!state.figPanelOpen[q.id] : !!isOrig;
+                    var srcPageText = (q.figureMeta && q.figureMeta.sourcePage) ? ('p. ' + q.figureMeta.sourcePage) : (q.page ? 'p. ' + q.page : 'Web');
+                    var label = isOrig ? ('📎 Original from source (' + srcPageText + ')') : (figSrc ? 'User Uploaded Figure' : 'No Figure Uploaded');
+                    figHtml = '<div class="q-figure-side' + (isPanelOpen ? '' : ' collapsed') + '" id="figside_' + q.id + '">' +
+                        '<div class="fig-panel-header">' +
+                        '<h4>📊 Reference Figure / Diagram</h4>' +
+                        '<div style="display:flex;align-items:center;gap:8px;">' +
+                        '<span style="font-size:0.68rem;color:#64748b;font-weight:600;">' + (q.figureRef || '') + '</span>' +
+                        '<button type="button" class="svg-btn" onclick="toggleFigureSide(' + q.id + ')">' + (isPanelOpen ? '▲ Hide' : '▼ Show') + '</button>' +
+                        '</div>' +
+                        '</div>' +
+                        '<div class="fig-body">' +
+                        '<div class="drop-zone" id="dropzone_' + q.id + '" style="display:' + (figSrc ? 'none' : 'block') + '" onclick="triggerUpload(' + q.id + ')">' +
+                        '📁 Click or drop image here (auto-resized ≤1400 px)' +
+                        '<input type="file" id="fileinput_' + q.id + '" accept="image/*" style="display:none;" onchange="handleFileUpload(' + q.id + ', this.files[0])" />' +
+                        '</div>' +
+                        '<div class="fig-preview" id="figpreview_' + q.id + '" style="display:' + (figSrc ? 'block' : 'none') + '">' +
+                        '<img id="figimg_' + q.id + '" src="' + (figSrc || '') + '" alt="' + ((q.figureMeta && q.figureMeta.altText) || 'Figure') + '" />' +
+                        '<div class="fig-label" id="figlabel_' + q.id + '">' + label + '</div>' +
+                        '</div>' +
+                        '<div class="fig-controls">' +
+                        '<button type="button" onclick="triggerUpload(' + q.id + ')">📤 Upload</button>' +
+                        (figSrc ? '<button type="button" onclick="deleteFigure(' + q.id + ')">🗑 Delete</button>' : '') +
+                        (!isOrig && FIGURE_IMAGES[String(q.id)] ? '<button type="button" class="btn-fig-reset" onclick="resetFigureToOriginal(' + q.id + ')">↩ Reset to original</button>' : '') +
+                        (figSrc ? '<button type="button" onclick="syncToBoard(' + q.id + ')">🎨 Board</button>' : '') +
+                        (figSrc ? '<button type="button" onclick="downloadFigure(' + q.id + ')">⬇ Save</button>' : '') +
+                        '</div>' +
+                        '</div>' +
+                        '</div>';
+                }
+
+                // Topic Badge mapping (dynamic from SHELL_CONFIG.topics)
+                var tCls = 'topic-1';
+                var _tlist = (typeof SHELL_CONFIG === 'object' && SHELL_CONFIG && SHELL_CONFIG.topics) ? SHELL_CONFIG.topics : [];
+                var _tidx = _tlist.indexOf(q.topic);
+                if (_tidx !== -1) tCls = 'topic-' + ((_tidx % 5) + 1);
+
+                var srcIcon = '📝 ';
+                if (q.source === 'textbook') srcIcon = '📖 ';
+                else if (q.source === 'web') srcIcon = '🌐 ';
+                else if (q.source === 'ai') srcIcon = '🤖 ';
+
+                // Passage HTML
+                var passageHtml = q.passage ? '<div class="q-passage">' + q.passage.replace(/\n/g, '<br />') + '</div>' : '';
+
+                // Status card class
+                var cardCls = 'q-wrapper';
+                if (isDone) cardCls += ' done';
+                else if (isRev) cardCls += ' revisit';
+                else if (isBm) cardCls += ' bookmarked';
+
+                // Question Number badge & text prefix (user requirement)
+                var qNumBadge = '<span class="q-badge qnum">Q' + paperQNo + ' (#' + q.id + ')</span>';
+                var qNumText = '<span class="q-number-prefix">Q' + paperQNo + '.</span>';
+
+                // Question Card Assembly (strictly in V9 order: header -> .q-text -> passage -> SVG -> options -> subQuestions -> buttons -> figure panel)
+                html += '<article class="' + cardCls + '" id="qcard_' + q.id + '">' +
+                    '<div class="q-main">' +
+                    '<div class="q-header">' +
+                    qNumBadge +
+                    '<span class="q-badge paper">PAPER ' + q.paper + '</span>' +
+                    '<span class="q-badge section">SEC ' + q.section + '</span>' +
+                    '<span class="q-badge marks">' + q.marks + ' ' + (q.marks === 1 ? 'MARK' : 'MARKS') + '</span>' +
+                    '<span class="q-badge source-' + q.source + '">' + srcIcon + (q.ref || q.source) + '</span>' +
+                    '<span class="q-badge ' + tCls + '">' + q.topic + '</span>' +
+                    '<span class="q-badge difficulty-' + (q.difficulty || 'medium') + '">' + (q.difficulty || 'medium') + '</span>' +
+                    '</div>' +
+                    '<div class="q-text">' + qNumText + q.question.replace(/\n/g, '<br />') + '</div>' +
+                    passageHtml +
+                    svgBlockHtml(q) +
+                    optHtml +
+                    subHtml +
+                    '<div class="hint-box" id="hint_' + q.id + '" style="display:' + (showHnt ? 'block' : 'none') + '">' +
+                    '💡 <strong>Hint:</strong> ' + (q.hint || 'Apply Theorem 10.1 (radius ⊥ tangent) or Theorem 10.2 (equal tangents from an external point).') +
+                    '</div>' +
+                    '<div class="solution-box" id="sol_' + q.id + '" style="display:' + (showAns ? 'block' : 'none') + '">' +
+                    '<h5>✅ Answer &amp; Step-by-Step Solution:</h5>' +
+                    (q.answer ? '<div><strong>Correct Answer:</strong> ' + q.answer + '</div>' : '') +
+                    '<div style="margin-top:6px;">' + (q.explanation ? q.explanation.replace(/\n/g, '<br />') : 'Full derivation given above.') + '</div>' +
+                    '</div>' +
+                    '<div class="q-actions">' +
+                    (q.options && q.options.length ? '<button type="button" class="btn-action btn-check" onclick="checkAnswer(' + q.id + ')">✓ Check Answer</button>' : '') +
+                    '<button type="button" class="btn-action btn-hint" onclick="toggleSingleHint(' + q.id + ')">💡 Hint</button>' +
+                    '<button type="button" class="btn-action" onclick="toggleSingleSol(' + q.id + ')">📖 Solution</button>' +
+                    '<button type="button" class="btn-action btn-board" onclick="openBoard(' + q.id + ')">✏️ Board</button>' +
+                    '<button type="button" class="btn-action ' + (isDone ? 'done-active' : '') + '" onclick="toggleDone(' + q.id + ')">✓ Done</button>' +
+                    '<button type="button" class="btn-action ' + (isRev ? 'revisit-active' : '') + '" onclick="toggleRevisit(' + q.id + ')">🔁 Revisit</button>' +
+                    '<button type="button" class="btn-action ' + (isBm ? 'active' : '') + '" onclick="toggleBookmark(' + q.id + ')">⭐ Bookmark</button>' +
+                    '</div>' +
+                    '</div>' +
+                    figHtml +
+                    '</article>';
+            });
+
+            grid.innerHTML = html;
+            setupFigureUpload();
+            updateStats();
+
+            if (window.MathJax && window.MathJax.typesetPromise) {
+                window.MathJax.typesetPromise();
+            }
+        }
+
+        // Option selection & Answer verification
+        function extractAnswerLetter(ans, options) {
+            if (!ans) return '';
+            var s = String(ans).trim();
+            if (/^[A-Za-z]$/.test(s)) return s.toUpperCase();
+            var m = s.match(/^\(?([A-Za-z])[\)\.\:\s]/);
+            if (m) return m[1].toUpperCase();
+            if (options && options.length) {
+                for (var i = 0; i < options.length; i++) {
+                    if (String(options[i]).trim() === s) {
+                        return String.fromCharCode(65 + i);
+                    }
+                }
+            }
+            return s.toUpperCase();
+        }
+
+        function updateOptionDOM(qid) {
+            var card = document.getElementById('qcard_' + qid);
+            if (!card) return;
+            var q = questionsData.find(function(item) { return item.id === qid; });
+            if (!q || !q.options) return;
+            var isChk = !!state.checked[qid];
+            var isCor = !!state.correct[qid];
+            var userSel = state.attempted[qid];
+            var ansLetter = extractAnswerLetter(q.answer, q.options);
+            var labels = card.querySelectorAll('.q-options label');
+            for (var i = 0; i < labels.length; i++) {
+                var letter = String.fromCharCode(65 + i);
+                var isSel = (userSel === letter);
+                var cls = '';
+                if (isChk) {
+                    if (isSel && isCor) cls = 'correct';
+                    else if (isSel && !isCor) cls = 'wrong';
+                    else if (letter === ansLetter) cls = 'correct';
+                } else if (isSel) {
+                    cls = 'selected';
+                }
+                labels[i].className = cls;
+                var inp = labels[i].querySelector('input[type="radio"]');
+                if (inp) inp.checked = isSel;
+            }
+        }
+
+        function selectOption(qid, letter) {
+            state.attempted[qid] = letter;
+            if (state.checked[qid]) {
+                delete state.checked[qid];
+                delete state.correct[qid];
+            }
+            saveState();
+            updateOptionDOM(qid);
+            updateStats();
+        }
+
+        function checkAnswer(qid) {
+            var q = questionsData.find(function(item) { return item.id === qid; });
+            if (!q) return;
+            var userSel = state.attempted[qid];
+            if (!userSel) {
+                alert('Please select an option before checking.');
+                return;
+            }
+            var ansLetter = extractAnswerLetter(q.answer, q.options);
+            state.checked[qid] = true;
+            state.correct[qid] = (userSel === ansLetter);
+            saveState();
+            updateOptionDOM(qid);
+            updateStats();
+        }
+
+        function toggleSingleHint(qid) {
+            var h = document.getElementById('hint_' + qid);
+            if (h) h.style.display = (h.style.display === 'block') ? 'none' : 'block';
+        }
+        function toggleSingleSol(qid) {
+            var s = document.getElementById('sol_' + qid);
+            if (s) s.style.display = (s.style.display === 'block') ? 'none' : 'block';
+        }
+        function toggleBookmark(qid) {
+            state.bookmarks[qid] = !state.bookmarks[qid];
+            if (!state.bookmarks[qid]) delete state.bookmarks[qid];
+            saveState();
+            renderQuestions();
+        }
+        function toggleDone(qid) {
+            state.done[qid] = !state.done[qid];
+            if (state.done[qid]) delete state.revisit[qid];
+            else delete state.done[qid];
+            saveState();
+            renderQuestions();
+        }
+        function toggleRevisit(qid) {
+            state.revisit[qid] = !state.revisit[qid];
+            if (state.revisit[qid]) delete state.done[qid];
+            else delete state.revisit[qid];
+            saveState();
+            renderQuestions();
+        }
+
+        // Update live counts on filters & Source-wise Distribution block
+        function updateFilterCounts() {
+            var pyq = 0, txt = 0, web = 0, ai = 0;
+            var papers = {};
+            var secs = {};
+            var tops = {};
+            var cfg = (typeof SHELL_CONFIG === 'object' && SHELL_CONFIG) ? SHELL_CONFIG : {};
+            (cfg.topics || []).forEach(function(t) { tops[t] = 0; });
+            var diffs = {easy:0, medium:0, hard:0};
+            var figs = 0;
+            questionsData.forEach(function(q) {
+                if (q.source === 'pyq') pyq++;
+                else if (q.source === 'textbook') txt++;
+                else if (q.source === 'web') web++;
+                else if (q.source === 'ai') ai++;
+                if (q.paper) papers[q.paper] = (papers[q.paper] || 0) + 1;
+                if (q.section) secs[q.section] = (secs[q.section] || 0) + 1;
+                if (q.topic) tops[q.topic] = (tops[q.topic] || 0) + 1;
+                if (diffs[q.difficulty] !== undefined) diffs[q.difficulty]++;
+                if (q.hasFigure) figs++;
+            });
+            var set = function(id, val) { var el = document.getElementById(id); if (el) el.textContent = val; };
+            set('cntPaperAll', questionsData.length);
+            for (var p = 1; p <= (cfg.papers || 10); p++) set('cntP' + p, papers[p] || 0);
+            set('cntAll', questionsData.length);
+            set('cntPyq', pyq); set('cntTextbook', txt); set('cntWeb', web); set('cntAi', ai);
+            set('cntSecAll', questionsData.length);
+            (cfg.sections || []).forEach(function(s) { set('cntSec' + s.id, secs[s.id] || 0); });
+            set('cntTopAll', questionsData.length);
+            (cfg.topics || []).forEach(function(t, idx) { set('cntTop' + (idx + 1), tops[t] || 0); });
+            set('cntDiffAll', questionsData.length);
+            set('cntDiffEasy', diffs.easy); set('cntDiffMed', diffs.medium); set('cntDiffHard', diffs.hard);
+            set('statFigures', figs);
+
+            var distEl = document.getElementById('distSummary');
+            if (distEl) {
+                var n = questionsData.length;
+                if (n === 0) {
+                    distEl.innerHTML = '• <strong>Loaded Questions:</strong> 0 (shell preview — data batches loaded in Phase 4/5)';
+                } else {
+                    var pct = function(x) { return ((x / n) * 100).toFixed(1) + '%'; };
+                    var sLbl = cfg.sources || {};
+                    var lines = [];
+                    if (pyq) lines.push('• <strong>' + (sLbl.pyq || 'PYQs') + ':</strong> ' + pyq + ' Qs (' + pct(pyq) + ')');
+                    if (txt) lines.push('• <strong>' + (sLbl.textbook || 'Textbook') + ':</strong> ' + txt + ' Qs (' + pct(txt) + ')');
+                    if (web) lines.push('• <strong>' + (sLbl.web || 'Web Reference') + ':</strong> ' + web + ' Qs (' + pct(web) + ')');
+                    if (ai) lines.push('• <strong>' + (sLbl.ai || 'AI Practice') + ':</strong> ' + ai + ' Qs (' + pct(ai) + ')');
+                    distEl.innerHTML = lines.join('<br />') || '• <strong>Total:</strong> ' + n + ' Qs';
+                }
+            }
+        }
+
+        // Update top stats
+        function updateStats() {
+            var total = questionsData.length;
+            var dn = Object.keys(state.done).length;
+            var att = Object.keys(state.attempted).length;
+            var cor = Object.keys(state.correct).filter(function(k) { return state.correct[k]; }).length;
+            var acc = att > 0 ? Math.round((cor / att) * 100) : 0;
+            var bm = Object.keys(state.bookmarks).length;
+
+            document.getElementById('statTotal').textContent = total;
+            document.getElementById('statDone').textContent = dn;
+            document.getElementById('statAttempted').textContent = att;
+            document.getElementById('statCorrect').textContent = cor;
+            document.getElementById('statAccuracy').textContent = acc + '%';
+            document.getElementById('statBookmarks').textContent = bm;
+        }
+
+        // ===== FIGURE UPLOAD & COMPRESSION ENGINE (V9 §3.2 / §3.5) =====
+        function compressImageFile(file, callback) {
+            var reader = new FileReader();
+            reader.onload = function(ev) {
+                var img = new Image();
+                img.onload = function() {
+                    var maxEdge = 1400;
+                    var w = img.width, h = img.height;
+                    if (w > maxEdge || h > maxEdge) {
+                        if (w >= h) { h = Math.round(h * (maxEdge / w)); w = maxEdge; }
+                        else { w = Math.round(w * (maxEdge / h)); h = maxEdge; }
+                    }
+                    var c = document.createElement('canvas');
+                    c.width = w; c.height = h;
+                    var ctx = c.getContext('2d');
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fillRect(0, 0, w, h);
+                    ctx.drawImage(img, 0, 0, w, h);
+                    callback(c.toDataURL('image/jpeg', 0.87));
+                };
+                img.onerror = function() { callback(ev.target.result); };
+                img.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function setupFigureUpload() {
+            document.querySelectorAll('.drop-zone').forEach(function(dz) {
+                if (dz.dataset.bound === '1') return;
+                dz.dataset.bound = '1';
+                var qid = parseInt(dz.id.replace('dropzone_', ''), 10);
+                dz.addEventListener('dragover', function(e) { e.preventDefault(); dz.classList.add('dragover'); });
+                dz.addEventListener('dragleave', function() { dz.classList.remove('dragover'); });
+                dz.addEventListener('drop', function(e) {
+                    e.preventDefault();
+                    dz.classList.remove('dragover');
+                    if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+                        handleFileUpload(qid, e.dataTransfer.files[0]);
+                    }
+                });
+            });
+        }
+
+        function toggleFigureSide(qid, forceOpen) {
+            var el = document.getElementById('figside_' + qid);
+            if (!el) return;
+            var open = (typeof forceOpen === 'boolean') ? forceOpen : el.classList.contains('collapsed');
+            el.classList.toggle('collapsed', !open);
+            state.figPanelOpen[qid] = open;
+            saveState();
+            var btn = el.querySelector('.fig-panel-header .svg-btn');
+            if (btn) btn.textContent = open ? '▲ Hide' : '▼ Show';
+        }
+        function toggleFigure(qid, forceOpen) { toggleFigureSide(qid, forceOpen); }
+
+        function restoreFigurePanelState() {
+            questionsData.forEach(function(q) {
+                if (!q.hasFigure) return;
+                if (state.figPanelOpen[q.id] !== undefined) {
+                    var el = document.getElementById('figside_' + q.id);
+                    if (el) el.classList.toggle('collapsed', !state.figPanelOpen[q.id]);
+                }
+            });
+        }
+
+        function triggerUpload(qid) {
+            var inp = document.getElementById('fileinput_' + qid);
+            if (inp) inp.click();
+        }
+        function handleFileUpload(qid, file) {
+            if (!file) return;
+            compressImageFile(file, function(dataUri) {
+                state.uploadedFigures[qid] = dataUri;
+                state.figPanelOpen[qid] = true;
+                saveState();
+                renderQuestions();
+            });
+        }
+        function deleteFigure(qid) {
+            if (!confirm('Delete figure for Question #' + qid + '?')) return;
+            delete state.uploadedFigures[qid];
+            saveState();
+            renderQuestions();
+        }
+        function downloadFigure(qid) {
+            var src = getFigureSrc(qid);
+            if (!src) return;
+            showSaveOverlay(src, 'Q' + qid + '_figure.jpg');
+        }
+
+        // iPhone-Safe Save Overlay
+        function showSaveOverlay(src, filename) {
+            var ov = document.getElementById('saveOverlay');
+            var img = document.getElementById('saveOverlayImg');
+            var link = document.getElementById('saveOverlayLink');
+            img.src = src;
+            link.href = src;
+            link.download = filename;
+            ov.style.display = 'flex';
+        }
+        function closeSaveOverlay(e) {
+            if (e.target.id === 'saveOverlay' || e.target.id === 'saveOverlayLink') {
+                document.getElementById('saveOverlay').style.display = 'none';
+            }
+        }
+
+        // ===== DRAWING BOARD CANVAS ENGINE =====
+        var boardModal = document.getElementById('boardModal');
+        var boardCanvas = document.getElementById('boardCanvas');
+        var bCtx = boardCanvas.getContext('2d');
+        var currentQidOnBoard = null;
+        var isDrawing = false;
+        var startX = 0, startY = 0;
+        var canvasMode = 'pen';
+        var canvasColor = '#1e3a8a';
+        var canvasSize = 3;
+        var canvasHistory = [];
+        var canvasHistoryIndex = -1;
+        var canvasDebounceTimer = null;
+
+        function openBoard(qid) {
+            currentQidOnBoard = qid;
+            document.getElementById('boardTitle').textContent = '🎨 Scratchpad & Rough Canvas – Question #' + qid;
+            boardModal.style.display = 'flex';
+            resizeBoardCanvas();
+
+            var saved = storage.getItem(DOC_ID + '_canvas_' + qid);
+            if (saved) {
+                var img = new Image();
+                img.onload = function() {
+                    bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+                    bCtx.drawImage(img, 0, 0);
+                    pushCanvasHistory();
+                };
+                img.src = saved;
+            } else {
+                bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+                canvasHistory = [];
+                canvasHistoryIndex = -1;
+                pushCanvasHistory();
+            }
+        }
+
+        function closeBoard() {
+            flushCanvasState();
+            boardModal.style.display = 'none';
+        }
+
+        function resizeBoardCanvas() {
+            var wrap = document.getElementById('canvasWrap');
+            boardCanvas.width = wrap.clientWidth;
+            boardCanvas.height = wrap.clientHeight;
+        }
+
+        function syncToBoard(qid) {
+            var src = getFigureSrc(qid);
+            if (!src) return;
+            openBoard(qid);
+            var img = new Image();
+            img.onload = function() {
+                var scale = Math.min((boardCanvas.width * 0.8) / img.width, (boardCanvas.height * 0.8) / img.height, 1);
+                var w = img.width * scale;
+                var h = img.height * scale;
+                var x = (boardCanvas.width - w) / 2;
+                var y = (boardCanvas.height - h) / 2;
+                bCtx.drawImage(img, x, y, w, h);
+                pushCanvasHistory();
+                saveCanvasStateDebounced();
+            };
+            img.src = src;
+        }
+
+        function setBoardMode(m) { canvasMode = m; }
+        function setBoardColor(c) { canvasColor = c; }
+        function setBoardSize(s) { canvasSize = parseInt(s, 10); }
+
+        function pushCanvasHistory() {
+            if (canvasHistoryIndex < canvasHistory.length - 1) {
+                canvasHistory = canvasHistory.slice(0, canvasHistoryIndex + 1);
+            }
+            canvasHistory.push(boardCanvas.toDataURL());
+            canvasHistoryIndex++;
+        }
+
+        function undoCanvas() {
+            if (canvasHistoryIndex > 0) {
+                canvasHistoryIndex--;
+                var img = new Image();
+                img.onload = function() {
+                    bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+                    bCtx.drawImage(img, 0, 0);
+                    flushCanvasState();
+                };
+                img.src = canvasHistory[canvasHistoryIndex];
+            }
+        }
+
+        function redoCanvas() {
+            if (canvasHistoryIndex < canvasHistory.length - 1) {
+                canvasHistoryIndex++;
+                var img = new Image();
+                img.onload = function() {
+                    bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+                    bCtx.drawImage(img, 0, 0);
+                    flushCanvasState();
+                };
+                img.src = canvasHistory[canvasHistoryIndex];
+            }
+        }
+
+        function clearCanvas() {
+            bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+            pushCanvasHistory();
+            flushCanvasState();
+        }
+
+        function downloadBoard() {
+            showSaveOverlay(boardCanvas.toDataURL('image/png'), 'board_Q' + currentQidOnBoard + '.png');
+        }
+
+        function saveCanvasStateDebounced() {
+            clearTimeout(canvasDebounceTimer);
+            canvasDebounceTimer = setTimeout(flushCanvasState, 600);
+        }
+        function flushCanvasState() {
+            clearTimeout(canvasDebounceTimer);
+            if (currentQidOnBoard !== null) {
+                storage.setItem(DOC_ID + '_canvas_' + currentQidOnBoard, boardCanvas.toDataURL());
+            }
+        }
+
+        document.addEventListener('visibilitychange', function() {
+            if (document.visibilityState === 'hidden') flushCanvasState();
+        });
+        window.addEventListener('beforeunload', flushCanvasState);
+
+        function getCanvasPos(e) {
+            var rect = boardCanvas.getBoundingClientRect();
+            var scaleX = boardCanvas.width / rect.width;
+            var scaleY = boardCanvas.height / rect.height;
+            return {
+                x: (e.clientX - rect.left) * scaleX,
+                y: (e.clientY - rect.top) * scaleY
+            };
+        }
+
+        boardCanvas.addEventListener('pointerdown', function(e) {
+            isDrawing = true;
+            boardCanvas.setPointerCapture(e.pointerId);
+            var pos = getCanvasPos(e);
+            startX = pos.x; startY = pos.y;
+            bCtx.beginPath();
+            bCtx.moveTo(startX, startY);
+            bCtx.lineCap = 'round';
+            bCtx.lineJoin = 'round';
+            bCtx.lineWidth = canvasMode === 'eraser' ? canvasSize * 8 : canvasSize;
+            bCtx.strokeStyle = canvasMode === 'eraser' ? '#ffffff' : canvasColor;
+        });
+
+        boardCanvas.addEventListener('pointermove', function(e) {
+            if (!isDrawing) return;
+            var pos = getCanvasPos(e);
+            if (canvasMode === 'line') {
+                var lastState = canvasHistory[canvasHistoryIndex];
+                if (lastState) {
+                    var img = new Image();
+                    img.onload = function() {
+                        bCtx.clearRect(0, 0, boardCanvas.width, boardCanvas.height);
+                        bCtx.drawImage(img, 0, 0);
+                        bCtx.beginPath();
+                        bCtx.moveTo(startX, startY);
+                        bCtx.lineTo(pos.x, pos.y);
+                        bCtx.stroke();
+                    };
+                    img.src = lastState;
+                }
+            } else {
+                bCtx.lineTo(pos.x, pos.y);
+                bCtx.stroke();
+            }
+        });
+
+        boardCanvas.addEventListener('pointerup', function(e) {
+            if (!isDrawing) return;
+            isDrawing = false;
+            boardCanvas.releasePointerCapture(e.pointerId);
+            pushCanvasHistory();
+            saveCanvasStateDebounced();
+        });
+
+        // Window exports for Figure Panel & Helpers
+        window.setupFigureUpload = setupFigureUpload;
+        window.toggleFigure = toggleFigure;
+        window.deleteFigure = deleteFigure;
+        window.downloadFigure = downloadFigure;
+        window.syncToBoard = syncToBoard;
+        window.toggleFigureSide = toggleFigureSide;
+        window.restoreFigurePanelState = restoreFigurePanelState;
+        window.compressImageFile = compressImageFile;
+        window.resetFigureToOriginal = resetFigureToOriginal;
+
+        // Initialize tool
+        document.addEventListener('DOMContentLoaded', function() {
+            loadState();
+            questionsData = loadQuestionsData();
+            renderQuestions();
+            restoreFigurePanelState();
+        });
+    </script>
+</body>
+</html>
